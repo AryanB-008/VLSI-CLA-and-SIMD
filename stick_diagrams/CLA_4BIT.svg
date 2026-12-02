@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660">
+  <defs>
+    <style>
+      text { font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 10px; font-weight: 500; fill: #475569; }
+      .rail-label { font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+      .gate-label { font-size: 10px; font-weight: 700; fill: #dc2626; }
+      .net-label { font-size: 9px; font-weight: 600; fill: #0f172a; }
+      .port-label { font-size: 9.5px; font-weight: 700; fill: #7e22ce; }
+      .stage-label { font-size: 9px; font-weight: 700; }
+      .legend-text { font-size: 9px; font-weight: 500; fill: #334155; }
+      .desc-text { font-size: 9px; font-weight: 500; fill: #64748b; }
+      .block-title { font-size: 10.5px; font-weight: 700; fill: #1e3a8a; }
+      .halo { paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.5px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="660" fill="#ffffff"/>
+
+  <!-- Title & Subtitles -->
+  <text x="500.0" y="22" text-anchor="middle" class="title">CLA_4BIT (4-Bit Unpipelined CLA Adder Core)</text>
+  <text x="500.0" y="38" text-anchor="middle" class="sub">124T — 3 Standard-Cell Placement Rows | High-Performance Carry Lookahead Core</text>
+  <text x="500.0" y="52" text-anchor="middle" class="sub">Row 1 (PG Blocks) → Row 2 (Carry Engine) → Row 3 (Sum Generation) | L=0.18u</text>
+
+  <!-- VDD Rail Top -->
+  <rect x="25" y="74" width="855" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="452" y="69" text-anchor="middle" class="rail-label">VDD (Row 1 Power Rail)</text>
+
+  <!-- Row 1: Propagate & Generate Block -->
+  <rect x="35" y="86" width="835" height="95" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" rx="4"/>
+  <rect x="45" y="94" width="220" height="18" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8" rx="3"/>
+  <text x="55" y="107" text-anchor="start" class="block-title">Row 1: PG_BLOCK_4BIT (4x PG_JOINT_11T)</text>
+
+  <rect x="70" y="125" width="140" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="140" y="146" text-anchor="middle" class="net-label">XPG0 (A0, B0 → P0, G0)</text>
+  <rect x="250" y="125" width="140" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="320" y="146" text-anchor="middle" class="net-label">XPG1 (A1, B1 → P1, G1)</text>
+  <rect x="430" y="125" width="140" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="500" y="146" text-anchor="middle" class="net-label">XPG2 (A2, B2 → P2, G2)</text>
+  <rect x="610" y="125" width="140" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="680" y="146" text-anchor="middle" class="net-label">XPG3 (A3, B3 → P3, G3)</text>
+
+  <!-- Mid Power Grid Rail 1 -->
+  <rect x="25" y="190" width="855" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="452" y="208" text-anchor="middle" class="rail-label">VSS / Shared Power Rail (Row 1 / Row 2 Interface)</text>
+
+  <!-- Row 2: Carry Lookahead Engine -->
+  <rect x="35" y="220" width="835" height="95" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" rx="4"/>
+  <rect x="45" y="228" width="220" height="18" fill="#f0fdf4" stroke="#86efac" stroke-width="0.8" rx="3"/>
+  <text x="55" y="241" text-anchor="start" class="block-title">Row 2: CLA_ENGINE (Carry Stages)</text>
+
+  <rect x="70" y="260" width="125" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="132" y="281" text-anchor="middle" class="net-label">XC1 (C1_B Carry)</text>
+  <rect x="230" y="260" width="135" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="297" y="281" text-anchor="middle" class="net-label">XC2 (AOI321 C2/C2_B)</text>
+  <rect x="400" y="260" width="125" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="462" y="281" text-anchor="middle" class="net-label">XOR_C31 (C3 Helper)</text>
+  <rect x="560" y="260" width="125" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="622" y="281" text-anchor="middle" class="net-label">XC4_0 / XC4_1 (C4)</text>
+  <rect x="715" y="260" width="135" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="782" y="281" text-anchor="middle" class="net-label">XMUX_C4 (C4 Mux)</text>
+
+  <!-- Mid Power Grid Rail 2 -->
+  <rect x="25" y="325" width="855" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="452" y="343" text-anchor="middle" class="rail-label">VDD / Shared Power Rail (Row 2 / Row 3 Interface)</text>
+
+  <!-- Row 3: Sum Generation Block -->
+  <rect x="35" y="355" width="835" height="95" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" rx="4"/>
+  <rect x="45" y="363" width="220" height="18" fill="#faf5ff" stroke="#d8b4fe" stroke-width="0.8" rx="3"/>
+  <text x="55" y="376" text-anchor="start" class="block-title">Row 3: SUM_BLOCK (Sum Units)</text>
+
+  <rect x="70" y="395" width="125" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="132" y="416" text-anchor="middle" class="net-label">XS0 (P0 ⊕ Cin → S0)</text>
+  <rect x="230" y="395" width="135" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="297" y="416" text-anchor="middle" class="net-label">XS1 (P1 ⊕ C1_B → S1)</text>
+  <rect x="400" y="395" width="135" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="467" y="416" text-anchor="middle" class="net-label">XS2 (P2 ⊕ C2 → S2)</text>
+  <rect x="565" y="395" width="125" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="627" y="416" text-anchor="middle" class="net-label">XMUX_C3 (C3 Mux)</text>
+  <rect x="715" y="395" width="135" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="782" y="416" text-anchor="middle" class="net-label">XS3 (P3 ⊕ C3 → S3)</text>
+
+  <!-- Bottom VSS Rail -->
+  <rect x="25" y="460" width="855" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="452" y="478" text-anchor="middle" class="rail-label">VSS (Row 3 Bottom Power Rail)</text>
+
+  <!-- Ports on Right Side (M3 Badges) -->
+  <rect x="900" y="110" width="85" height="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="942" y="124" text-anchor="middle" class="port-label">A[3:0], B[3:0]</text>
+  <rect x="900" y="140" width="85" height="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="942" y="154" text-anchor="middle" class="port-label">Cin (M3)</text>
+  <rect x="900" y="390" width="85" height="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="942" y="404" text-anchor="middle" class="port-label">S[3:0] (M3)</text>
+  <rect x="900" y="420" width="85" height="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="942" y="434" text-anchor="middle" class="port-label">Cout (M3)</text>
+
+  <!-- Legend -->
+  <rect x="25" y="500" width="950" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <rect x="35" y="513" width="16" height="4" fill="#dc2626" rx="1"/>
+  <text x="56" y="518" class="legend-text">Poly</text>
+  <rect x="100" y="513" width="16" height="4" fill="#16a34a" rx="1"/>
+  <text x="121" y="518" class="legend-text">Diff</text>
+  <rect x="165" y="513" width="16" height="4" fill="#2563eb" rx="1"/>
+  <text x="186" y="518" class="legend-text">M1</text>
+  <line x1="225" y1="515" x2="243" y2="515" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="4,2"/>
+  <text x="248" y="518" class="legend-text">M2</text>
+  <rect x="290" y="509" width="12" height="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="2"/>
+  <text x="307" y="518" class="legend-text">M3 (Port)</text>
+  <rect x="390" y="510" width="10" height="10" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="406" y="518" class="legend-text">Contact / Via</text>
+
+  <!-- Technical Description Notes -->
+  <text x="500.0" y="546" text-anchor="middle" class="desc-text">CLA_4BIT: Complete 4-Bit Carry Lookahead Core composed of 3 standard-cell placement rows (124 transistors)</text>
+  <text x="500.0" y="562" text-anchor="middle" class="desc-text">Row 1: 4-Bit PG Generation | Row 2: Carry Lookahead Engine (C1_B, C2, C3, C4) | Row 3: 4-Bit Sum Network</text>
+  <text x="500.0" y="578" text-anchor="middle" class="desc-text">Floorplan features continuous shared power grid (VDD/VSS rails between adjacent rows) and vertical Metal 2 routing</text>
+</svg>

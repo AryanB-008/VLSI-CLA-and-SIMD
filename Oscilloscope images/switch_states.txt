@@ -1,0 +1,55 @@
+Boolean Board 4-bit Adder — Switch & LED States (Images 1.jpg to 23.jpg)
+========================================================================
+Orientation: UP = ON (1), DOWN = OFF (0)
+Bit order  : SW15..SW0 (left-to-right on board) and LD15..LD0 (left-to-right on board)
+
+Img |SW15..0 (1=ON, 0=OFF)| LD4-0 | A (SW3:0) | B (SW7:4) | Cin | A+B+Cin | Obs | Match | ON Switches
+----+---------------------+-------+-----------+-----------+-----+---------+-----+-------+-------------------------------
+ 1  | 0000 0000 0000 0000 | 00000 | 0000 ( 0) | 0000 ( 0) |  0  |    0    |  0  | YES   | None
+ 2  | 0000 0000 0000 0001 | 00001 | 0001 ( 1) | 0000 ( 0) |  0  |    1    |  1  | YES   | SW0
+ 3  | 0000 0000 0000 0010 | 00010 | 0010 ( 2) | 0000 ( 0) |  0  |    2    |  2  | YES   | SW1
+ 4  | 0000 0000 0001 0000 | 00001 | 0000 ( 0) | 0001 ( 1) |  0  |    1    |  1  | YES   | SW4
+ 5  | 0000 0000 0010 0000 | 00010 | 0000 ( 0) | 0010 ( 2) |  0  |    2    |  2  | YES   | SW5
+ 6  | 0000 0000 0010 0001 | 00011 | 0001 ( 1) | 0010 ( 2) |  0  |    3    |  3  | YES   | SW5,SW0
+ 7  | 0000 0000 0001 0001 | 00010 | 0001 ( 1) | 0001 ( 1) |  0  |    2    |  2  | YES   | SW4,SW0
+ 8  | 0000 0000 0001 0011 | 00100 | 0011 ( 3) | 0001 ( 1) |  0  |    4    |  4  | YES   | SW4,SW1,SW0
+ 9  | 0000 0000 0010 0001 | 00011 | 0001 ( 1) | 0010 ( 2) |  0  |    3    |  3  | YES   | SW5,SW0
+10  | 0000 0000 0000 0000 | 00000 | 0000 ( 0) | 0000 ( 0) |  0  |    0    |  0  | YES   | None
+11  | 0000 0000 0000 0100 | 00100 | 0100 ( 4) | 0000 ( 0) |  0  |    4    |  4  | YES   | SW2
+12  | 0000 0000 0100 0000 | 00100 | 0000 ( 0) | 0100 ( 4) |  0  |    4    |  4  | YES   | SW6
+13  | 0000 0000 0000 1000 | 01000 | 1000 ( 8) | 0000 ( 0) |  0  |    8    |  8  | YES   | SW3
+14  | 0000 0000 1000 0000 | 01000 | 0000 ( 0) | 1000 ( 8) |  0  |    8    |  8  | YES   | SW7
+15  | 0000 0000 1100 0000 | 01100 | 0000 ( 0) | 1100 (12) |  0  |   12    | 12  | YES   | SW7,SW6
+16  | 0000 0000 1000 0100 | 01100 | 0100 ( 4) | 1000 ( 8) |  0  |   12    | 12  | YES   | SW7,SW2
+17  | 0000 0000 0100 1000 | 01100 | 1000 ( 8) | 0100 ( 4) |  0  |   12    | 12  | YES   | SW6,SW3
+18  | 0000 0000 1100 1000 | 10100 | 1000 ( 8) | 1100 (12) |  0  |   20    | 20  | YES   | SW7,SW6,SW3
+19  | 0000 0000 0000 0000 | 00000 | 0000 ( 0) | 0000 ( 0) |  0  |    0    |  0  | YES   | None
+20  | 0000 0000 1000 1000 | 10000 | 1000 ( 8) | 1000 ( 8) |  0  |   16    | 16  | YES   | SW7,SW3
+21  | 0000 0000 1100 0100 | 10000 | 0100 ( 4) | 1100 (12) |  0  |   16    | 16  | YES   | SW7,SW6,SW2
+22  | 0000 0000 1111 1111 | 11110 | 1111 (15) | 1111 (15) |  0  |   30    | 30  | YES   | SW7,SW6,SW5,SW4,SW3,SW2,SW1,SW0
+23  | 0000 0001 1111 1111 | 11111 | 1111 (15) | 1111 (15) |  1  |   31    | 31  | YES   | SW8,SW7,SW6,SW5,SW4,SW3,SW2,SW1,SW0
+
+Switch-to-Signal Mapping (23/23 Verified from Photos + fpga/adder_4_bit.xdc)
+----------------------------------------------------------------------------
+Inputs (Slide Switches, UP=1, DOWN=0):
+  SW0  (V2)  -> a_[0]   (Operand A bit 0, weight 1)   [Verified in Img 2: SW0=1 -> LD0=1]
+  SW1  (U2)  -> a_[1]   (Operand A bit 1, weight 2)   [Verified in Img 3: SW1=1 -> LD1=1]
+  SW2  (U1)  -> a_[2]   (Operand A bit 2, weight 4)   [Verified in Img 11: SW2=1 -> LD2=1]
+  SW3  (T2)  -> a_[3]   (Operand A bit 3, weight 8)   [Verified in Img 13: SW3=1 -> LD3=1]
+  SW4  (T1)  -> b_[0]   (Operand B bit 0, weight 1)   [Verified in Img 4: SW4=1 -> LD0=1; Img 7: SW4+SW0 -> LD1=1]
+  SW5  (R2)  -> b_[1]   (Operand B bit 1, weight 2)   [Verified in Img 5: SW5=1 -> LD1=1; Img 6: SW5+SW0 -> LD1,0=11]
+  SW6  (R1)  -> b_[2]   (Operand B bit 2, weight 4)   [Verified in Img 12: SW6=1 -> LD2=1; Img 17: SW6+SW3 -> LD3,2=11 (12)]
+  SW7  (P2)  -> b_[3]   (Operand B bit 3, weight 8)   [Verified in Img 14: SW7=1 -> LD3=1; Img 20: SW7+SW3 -> LD4=1 (16)]
+  SW8  (P1)  -> c_in_   (Carry-In, weight 1)          [Verified in Img 22 vs 23: SW8=0->30, SW8=1->31]
+  SW9..SW15  -> Unused / Always OFF (0) in all 23 photos
+                Note: fpga/adder_4_bit.xdc assigns SW15 (K1) to active-low rst,
+                but SW15 is DOWN (0) in all 23 photos while the board is actively
+                computing sums, indicating the flashed bitstream does not gate on SW15=0.
+
+Outputs (Discrete LEDs, and mirrored on PmodA per reference screenshot):
+  LD0  (G1)  -> s[0]    (Sum bit 0) / PmodA Pin 1 (B13)
+  LD1  (G2)  -> s[1]    (Sum bit 1) / PmodA Pin 2 (A13)
+  LD2  (F1)  -> s[2]    (Sum bit 2) / PmodA Pin 3 (B14)
+  LD3  (F2)  -> s[3]    (Sum bit 3) / PmodA Pin 4 (A14)
+  LD4  (E1)  -> c_out   (Carry-Out) / PmodA Pin 7 (E12)
+  LD5..LD15  -> Always OFF (0) in all 23 photos

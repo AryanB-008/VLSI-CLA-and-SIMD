@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 720" width="1060" height="720">
+  <defs>
+    <style>
+      text { font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 10px; font-weight: 500; fill: #475569; }
+      .rail-label { font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+      .gate-label { font-size: 10px; font-weight: 700; fill: #dc2626; }
+      .net-label { font-size: 9px; font-weight: 600; fill: #0f172a; }
+      .port-label { font-size: 9.5px; font-weight: 700; fill: #7e22ce; }
+      .stage-label { font-size: 9px; font-weight: 700; }
+      .legend-text { font-size: 9px; font-weight: 500; fill: #334155; }
+      .desc-text { font-size: 9px; font-weight: 500; fill: #64748b; }
+      .block-title { font-size: 10.5px; font-weight: 700; fill: #1e3a8a; }
+      .halo { paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.5px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1060" height="720" fill="#ffffff"/>
+
+  <!-- Title & Subtitles -->
+  <text x="530.0" y="22" text-anchor="middle" class="title">CLA_ADDER_4BIT (Complete 4-Bit Pipelined CLA Adder)</text>
+  <text x="530.0" y="38" text-anchor="middle" class="sub">278T Top-Level Chip Macro | 4 Logical Rows (placed layout: 5 rows) | 14x TSPC DFFs | L=0.18u</text>
+  <text x="530.0" y="52" text-anchor="middle" class="sub">Row 1 (9x DFF_IN) → Row 2 (PG Logic) → Row 3 (Carry/Sum Core) → Row 4 (5x DFF_OUT)</text>
+
+  <!-- VDD Rail Top -->
+  <rect x="25" y="74" width="915" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="482" y="69" text-anchor="middle" class="rail-label">VDD (Row 1 Input Register Power Rail)</text>
+
+  <!-- Row 1: Input Register Stage (TSPC_DFF_IN x9) -->
+  <rect x="35" y="86" width="895" height="85" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" rx="4"/>
+  <rect x="45" y="94" width="240" height="18" fill="#fee2e2" stroke="#fca5a5" stroke-width="0.8" rx="3"/>
+  <text x="55" y="107" text-anchor="start" class="block-title">Row 1: Input Registers (9x TSPC_DFF_IN)</text>
+
+  <rect x="50" y="122" width="85" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="92" y="143" text-anchor="middle" class="net-label">XRA0 (a0)</text>
+  <rect x="145" y="122" width="85" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="187" y="143" text-anchor="middle" class="net-label">XRA1 (a1)</text>
+  <rect x="240" y="122" width="85" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="282" y="143" text-anchor="middle" class="net-label">XRA2 (a2)</text>
+  <rect x="335" y="122" width="85" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="377" y="143" text-anchor="middle" class="net-label">XRA3 (a3)</text>
+  <rect x="430" y="122" width="85" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="472" y="143" text-anchor="middle" class="net-label">XRC (cin)</text>
+  <rect x="525" y="122" width="85" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="567" y="143" text-anchor="middle" class="net-label">XRB0 (b0)</text>
+  <rect x="620" y="122" width="85" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="662" y="143" text-anchor="middle" class="net-label">XRB1 (b1)</text>
+  <rect x="715" y="122" width="85" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="757" y="143" text-anchor="middle" class="net-label">XRB2 (b2)</text>
+  <rect x="810" y="122" width="85" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="852" y="143" text-anchor="middle" class="net-label">XRB3 (b3)</text>
+
+  <!-- Mid Power Grid Rail 1 -->
+  <rect x="25" y="180" width="915" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="482" y="198" text-anchor="middle" class="rail-label">VSS (Shared Rail: Row 1 / Row 2)</text>
+
+  <!-- Row 2: PG Logic (4x PG_JOINT_11T) -->
+  <rect x="35" y="210" width="895" height="85" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" rx="4"/>
+  <rect x="45" y="218" width="240" height="18" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8" rx="3"/>
+  <text x="55" y="231" text-anchor="start" class="block-title">Row 2: PG Generation (4x PG_JOINT_11T)</text>
+
+  <rect x="65" y="246" width="180" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="155" y="267" text-anchor="middle" class="net-label">XPG0 (P0, G0)</text>
+  <rect x="275" y="246" width="180" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="365" y="267" text-anchor="middle" class="net-label">XPG1 (P1, G1)</text>
+  <rect x="485" y="246" width="180" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="575" y="267" text-anchor="middle" class="net-label">XPG2 (P2, G2)</text>
+  <rect x="695" y="246" width="180" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="785" y="267" text-anchor="middle" class="net-label">XPG3 (P3, G3)</text>
+
+  <!-- Mid Power Grid Rail 2 -->
+  <rect x="25" y="305" width="915" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="482" y="323" text-anchor="middle" class="rail-label">VDD (Shared Rail: Row 2 / Row 3)</text>
+
+  <!-- Row 3: Carry & Sum Core -->
+  <rect x="35" y="335" width="895" height="85" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" rx="4"/>
+  <rect x="45" y="343" width="260" height="18" fill="#f0fdf4" stroke="#86efac" stroke-width="0.8" rx="3"/>
+  <text x="55" y="356" text-anchor="start" class="block-title">Row 3: Carry Engine &amp; Sum Logic</text>
+
+  <rect x="55" y="371" width="150" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="130" y="392" text-anchor="middle" class="net-label">Carry Stage (XC1, XC2)</text>
+  <rect x="235" y="371" width="150" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="310" y="392" text-anchor="middle" class="net-label">C4 Logic (XC4_0, XMUX)</text>
+  <rect x="415" y="371" width="130" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="480" y="392" text-anchor="middle" class="net-label">Sum 0 &amp; 1 (XS0, XS1)</text>
+  <rect x="575" y="371" width="130" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="640" y="392" text-anchor="middle" class="net-label">Sum 2 (2x INV, MUX_S2)</text>
+  <rect x="735" y="371" width="140" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="805" y="392" text-anchor="middle" class="net-label">Sum 3 (XS3, MUX_C3)</text>
+
+  <!-- Mid Power Grid Rail 3 -->
+  <rect x="25" y="430" width="915" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="482" y="448" text-anchor="middle" class="rail-label">VSS (Shared Rail: Row 3 / Row 4)</text>
+
+  <!-- Row 4: Output Register Stage (TSPC_DFF_OUT x5) -->
+  <rect x="35" y="460" width="895" height="85" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" rx="4"/>
+  <rect x="45" y="468" width="250" height="18" fill="#faf5ff" stroke="#d8b4fe" stroke-width="0.8" rx="3"/>
+  <text x="55" y="481" text-anchor="start" class="block-title">Row 4: Output Registers (5x TSPC_DFF_OUT)</text>
+
+  <rect x="75" y="496" width="140" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="145" y="517" text-anchor="middle" class="net-label">XRS0 (S0 → S_out0)</text>
+  <rect x="245" y="496" width="140" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="315" y="517" text-anchor="middle" class="net-label">XRS1 (S1 → S_out1)</text>
+  <rect x="415" y="496" width="140" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="485" y="517" text-anchor="middle" class="net-label">XRS2 (S2 → S_out2)</text>
+  <rect x="585" y="496" width="140" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="655" y="517" text-anchor="middle" class="net-label">XRS3 (S3 → S_out3)</text>
+  <rect x="755" y="496" width="140" height="35" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <text x="825" y="517" text-anchor="middle" class="net-label">XRCO (C4 → Cout_out)</text>
+
+  <!-- Bottom Rail -->
+  <rect x="25" y="555" width="915" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="482" y="573" text-anchor="middle" class="rail-label">VDD (Row 4 Bottom Power Rail)</text>
+
+  <!-- Ports on Right Side (M3 Badges) -->
+  <rect x="960" y="115" width="85" height="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="1002" y="129" text-anchor="middle" class="port-label">a_in[3:0]</text>
+  <rect x="960" y="140" width="85" height="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="1002" y="154" text-anchor="middle" class="port-label">b_in[3:0]</text>
+  <rect x="960" y="165" width="85" height="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="1002" y="179" text-anchor="middle" class="port-label">CLK (M3)</text>
+  <rect x="960" y="490" width="85" height="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="1002" y="504" text-anchor="middle" class="port-label">S_out[3:0]</text>
+  <rect x="960" y="515" width="85" height="20" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="1002" y="529" text-anchor="middle" class="port-label">Cout_out</text>
+
+  <!-- Legend -->
+  <rect x="25" y="590" width="1010" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <rect x="35" y="603" width="16" height="4" fill="#dc2626" rx="1"/>
+  <text x="56" y="608" class="legend-text">Poly</text>
+  <rect x="100" y="603" width="16" height="4" fill="#16a34a" rx="1"/>
+  <text x="121" y="608" class="legend-text">Diff</text>
+  <rect x="165" y="603" width="16" height="4" fill="#2563eb" rx="1"/>
+  <text x="186" y="608" class="legend-text">M1</text>
+  <line x1="225" y1="605" x2="243" y2="605" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="4,2"/>
+  <text x="248" y="608" class="legend-text">M2</text>
+  <rect x="290" y="599" width="12" height="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="2"/>
+  <text x="307" y="608" class="legend-text">M3 (Port)</text>
+  <rect x="390" y="600" width="10" height="10" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="406" y="608" class="legend-text">Contact / Via</text>
+
+  <!-- Technical Description Notes -->
+  <text x="530.0" y="636" text-anchor="middle" class="desc-text">CLA_ADDER_4BIT: Complete 4-Bit Pipelined Carry Lookahead Adder Chip Macro (278 transistors total)</text>
+  <text x="530.0" y="652" text-anchor="middle" class="desc-text">Stick view grouped in 4 logical rows — Input Registers (9x DFF), PG Logic, Carry/Sum Core, Output Registers (5x DFF); the placed layout mixes them over 5 rows</text>
+  <text x="530.0" y="668" text-anchor="middle" class="desc-text">Pipelined timing: positive-edge sampling on one CLK, no hold violations; post-layout 512/512 vectors correct up to 1.333 GHz</text>
+</svg>

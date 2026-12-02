@@ -1,0 +1,1489 @@
+* NGSPICE file created from CLA_ADDER_4BIT.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt CLA_ADDER_4BIT a_in0 a_in1 a_in2 a_in3 b_in0 b_in1 b_in2 b_in3 cin_in CLK
++ S_out0 S_out1 S_out2 S_out3 Cout_out VDD VSS
+M1000 VDD a1_reg a_95_88# VDD pfet w=0.54u l=0.18u
++  ad=23.0769p pd=151.02u as=0.2916p ps=2.16u
+M1001 a_224_11# b_in3 a_216_11# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.486p ps=2.88u
+M1002 a0_reg a_85_378# VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=22.1292p ps=135.72u
+M1003 S0 a_140_326# a_157_326# VDD pfet w=0.72u l=0.18u
++  ad=0.4536p pd=2.7u as=0.3564p ps=2.7u
+M1004 VDD a_243_378# cin_reg VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0.5103p ps=2.88u
+M1005 VDD a_438_290# S_out1 VDD pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.5832p ps=3.24u
+M1006 a2_reg a_212_88# VDD VDD pfet w=0.81u l=0.18u
++  ad=0.5103p pd=2.88u as=0p ps=0u
+M1007 b3_reg a_381_11# XCLA_P3 Gnd nfet w=0.72u l=0.18u
++  ad=0.9234p pd=5.76u as=0.6966p ps=4.68u
+M1008 a_247_11# a_216_11# a_240_11# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1009 a_438_290# CLK a_450_304# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1010 a_26_164# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1011 a_398_164# C4 a_390_164# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.486p ps=2.88u
+M1012 VSS a_78_326# a_96_326# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.324p ps=2.34u
+M1013 cin_reg a_243_378# VDD VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1014 a_254_326# CLK a_243_378# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.3888p ps=2.52u
+M1015 VSS a3_reg a_381_11# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1016 a_326_11# b2_reg VSS Gnd nfet w=0.54u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1017 XCLA_C4_0 XCLA_C4_0_B VSS Gnd nfet w=0.54u l=0.18u
++  ad=0.5346p pd=4.14u as=0p ps=0u
+M1018 VSS CLK a_313_302# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.567p ps=3.06u
+M1019 XCLA_C1_B XCLA_P1 S1 Gnd nfet w=0.36u l=0.18u
++  ad=0.5022p pd=3.96u as=0.2268p ps=1.98u
+M1020 a_112_88# b1_reg VSS Gnd nfet w=0.54u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1021 VSS XCLA_G2 a_7_344# Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.2268p ps=1.98u
+M1022 XCLA_S2_1 XCLA_C2_B S2 VDD pfet w=0.54u l=0.18u
++  ad=0.5346p pd=4.14u as=0.3402p ps=2.34u
+M1023 a_402_88# a_376_140# a_402_140# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1024 VSS CLK a_10_164# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1025 VDD cin_reg a_140_326# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.3888p ps=2.52u
+M1026 a_416_302# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1027 VSS a_205_140# a_223_142# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.324p ps=2.34u
+M1028 XCLA_P3 a_318_88# S3 Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.3402p ps=2.34u
+M1029 b3_reg a3_reg XCLA_P3 VDD pfet w=0.72u l=0.18u
++  ad=1.0287p pd=5.94u as=0.7776p ps=5.04u
+M1030 VDD CLK a_376_140# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1031 a_71_326# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1032 a_381_378# XCLA_C3_1 XCLA_C4_1_B VDD pfet w=0.72u l=0.18u
++  ad=0.8424p pd=5.22u as=0.4536p ps=2.7u
+M1033 VSS XCLA_G3 XCLA_C4_0_B Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.3402p ps=2.34u
+M1034 a_254_250# a_228_302# a_254_302# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1035 a_313_302# S2 a_305_302# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.486p ps=2.88u
+M1036 S1 a_95_164# a_112_164# Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.5184p ps=3.6u
+M1037 VDD CLK a_216_11# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1038 a_7_344# XCLA_P2 VSS Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1039 VSS a1_reg a_95_88# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1040 XCLA_P3 XCLA_C3 S3 VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.4536p ps=2.7u
+M1041 VDD XCLA_G2 a_19_382# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.2268p ps=1.98u
+M1042 a_243_378# a_236_326# VDD VDD pfet w=0.72u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1043 S3 XCLA_C3 a_335_88# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.5832p ps=3.96u
+M1044 a_236_326# a_205_326# a_229_326# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1045 VSS CLK a_398_302# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.567p ps=3.06u
+M1046 a_205_140# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1047 a_40_88# a_33_140# VDD VDD pfet w=0.72u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1048 VSS a_381_11# XCLA_G3 Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.5184p ps=3.06u
+M1049 XCLA_C4_1_B XCLA_P3 a_381_378# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1050 XCLA_C4_0_B XCLA_G2 a_326_326# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.3402p ps=2.34u
+M1051 a_265_11# CLK a_254_63# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.3888p ps=2.52u
+M1052 a_51_164# CLK a_40_227# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.3888p ps=2.52u
+M1053 a_154_11# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1054 VSS CLK a_384_140# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.567p ps=3.06u
+M1055 a_19_382# XCLA_P2 a_7_344# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1056 XCLA_C3_1 a_7_344# VDD VDD pfet w=0.9u l=0.18u
++  ad=0.648p pd=4.68u as=0p ps=0u
+M1057 VDD CLK a_47_326# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1058 a_160_224# XCLA_P1 XCLA_C2_B VDD pfet w=0.99u l=0.18u
++  ad=2.2275p pd=12.42u as=1.8711p ps=9.72u
+M1059 a_68_63# a_61_11# VDD VDD pfet w=0.72u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1060 XCLA_C1_B cin_reg a_191_306# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.3402p ps=2.34u
+M1061 a1_reg a_68_63# VDD VDD pfet w=0.81u l=0.18u
++  ad=0.5103p pd=2.88u as=0p ps=0u
+M1062 XCLA_C3_1 XCLA_C2 XCLA_C3 Gnd nfet w=0.54u l=0.18u
++  ad=0.5346p pd=4.14u as=0.3402p ps=2.34u
+M1063 a_236_326# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1064 b2_reg a_309_11# XCLA_P2 Gnd nfet w=0.72u l=0.18u
++  ad=0.9234p pd=5.76u as=0.4536p ps=2.7u
+M1065 a_326_326# XCLA_P3 VSS Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1066 a_182_250# cin_reg XCLA_C1_B VDD pfet w=0.72u l=0.18u
++  ad=0.7776p pd=5.04u as=0.6156p ps=4.32u
+M1067 a_54_11# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1068 XCLA_C4_0 XCLA_C4_0_B VDD VDD pfet w=0.9u l=0.18u
++  ad=0.6966p pd=4.86u as=0p ps=0u
+M1069 XCLA_G0 a_95_250# b0_reg VDD pfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=1.0287p ps=5.94u
+M1070 a_182_140# a_in2 a_174_140# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.486p ps=2.88u
+M1071 a_384_140# S3 a_376_140# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.486p ps=2.88u
+M1072 cin_reg a_243_378# VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1073 VDD CLK a_2_302# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1074 XCLA_C2_B XCLA_P1 a_160_224# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1075 a_414_164# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1076 a_191_306# XCLA_P0 VSS Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1077 a_331_250# a_305_302# a_331_302# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1078 XCLA_C3 XCLA_C2_B XCLA_G2 Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.81p ps=5.22u
+M1079 XCLA_C1_B XCLA_P0 a_182_250# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1080 b0_reg a0_reg XCLA_P0 VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.7776p ps=5.04u
+M1081 XCLA_C4_1 XCLA_C4_1_B VSS Gnd nfet w=0.54u l=0.18u
++  ad=0.486p pd=3.96u as=0p ps=0u
+M1082 VSS a_95_88# XCLA_G1 Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.5184p ps=3.06u
+M1083 VSS CLK a_224_11# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1084 a_160_224# XCLA_G1 VDD VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1085 VSS CLK a_398_164# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1086 VSS a_236_326# a_254_326# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1087 VDD a_33_140# a_40_88# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1088 b2_reg a2_reg XCLA_P2 VDD pfet w=0.72u l=0.18u
++  ad=1.0287p pd=5.94u as=0.4536p ps=2.7u
+M1089 XCLA_C3 XCLA_C2 XCLA_G2 VDD pfet w=0.54u l=0.18u
++  ad=0.3402p pd=2.34u as=0.6966p ps=4.86u
+M1090 a_212_88# a_205_140# VDD VDD pfet w=0.72u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1091 XCLA_G3 a_381_11# b3_reg VDD pfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1092 XCLA_P0 a_95_250# a_112_250# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.8424p ps=4.32u
+M1093 VSS XCLA_G3 XCLA_C4_1_B Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.3402p ps=2.34u
+M1094 VDD XCLA_G1 a_160_224# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1095 a3_reg a_161_63# VDD VDD pfet w=0.81u l=0.18u
++  ad=0.5103p pd=2.88u as=0p ps=0u
+M1096 a_161_63# a_154_11# VDD VDD pfet w=0.72u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1097 VDD a_61_11# a_68_63# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1098 VDD a_424_119# S_out3 VDD pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.5832p ps=3.24u
+M1099 b1_reg a1_reg XCLA_P1 VDD pfet w=0.72u l=0.18u
++  ad=1.0287p pd=5.94u as=0.4536p ps=2.7u
+M1100 VSS a_309_11# XCLA_G2 Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1101 a_147_11# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1102 a_186_164# XCLA_P1 VSS Gnd nfet w=0.9u l=0.18u
++  ad=2.43p pd=9u as=0p ps=0u
+M1103 a_439_164# CLK a_431_164# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.3888p ps=2.52u
+M1104 a_436_142# a_402_88# VSS Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0p ps=0u
+M1105 b1_reg a_95_88# XCLA_P1 Gnd nfet w=0.72u l=0.18u
++  ad=0.9234p pd=5.76u as=0.4536p ps=2.7u
+M1106 a1_reg a_68_63# VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1107 a_33_140# a_2_140# a_26_140# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1108 a_288_304# a_254_250# VSS Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0p ps=0u
+M1109 a_10_302# b_in0 a_2_302# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.486p ps=2.88u
+M1110 VSS a_247_11# a_265_11# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1111 VDD a_254_63# b3_reg VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1112 S2 XCLA_C2 XCLA_S2_0 VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.5832p ps=4.32u
+M1113 a_198_140# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1114 a_421_164# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1115 XCLA_P1 a1_reg a_112_88# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1116 XCLA_C4_1 XCLA_C4_1_B VDD VDD pfet w=0.9u l=0.18u
++  ad=0.648p pd=4.68u as=0p ps=0u
+M1117 a_51_142# CLK a_40_88# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.3888p ps=2.52u
+M1118 XCLA_P0 a_140_326# S0 Gnd nfet w=0.54u l=0.18u
++  ad=0.6966p pd=4.68u as=0.3402p ps=2.34u
+M1119 a_160_224# XCLA_G0 a_204_224# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=1.8711p ps=9.72u
+M1120 VDD a2_reg a_309_11# VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1121 a_247_11# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1122 VDD a_40_88# b1_reg VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1123 VSS CLK a_55_326# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1124 VSS a_33_302# a_51_304# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.324p ps=2.34u
+M1125 VSS CLK a_182_140# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1126 a_38_11# a_in1 a_30_11# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.486p ps=2.88u
+M1127 VSS XCLA_G1 XCLA_C2_B Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=1.782p ps=7.56u
+M1128 a_421_164# a_390_164# a_414_164# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1129 a_26_302# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1130 b1_reg a_40_88# VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1131 VDD XCLA_C3 a_318_88# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.3888p ps=2.52u
+M1132 a_398_302# S1 a_390_302# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.486p ps=2.88u
+M1133 XCLA_C2 XCLA_C2_B VSS Gnd nfet w=0.54u l=0.18u
++  ad=0.243p pd=1.98u as=0p ps=0u
+M1134 VDD a_154_11# a_161_63# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1135 a_61_11# a_30_11# a_54_11# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1136 VDD a_205_140# a_212_88# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1137 S0 cin_reg a_157_326# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.5832p ps=3.96u
+M1138 a_204_224# cin_reg XCLA_C2_B VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1139 XCLA_P3 a3_reg a_398_11# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1140 a_112_164# XCLA_C1_B VSS Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1141 XCLA_C4_1 XCLA_C2 C4 Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.3402p ps=2.34u
+M1142 XCLA_G2 a_309_11# b2_reg VDD pfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1143 VDD XCLA_S2_1 XCLA_S2_0 VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1144 XCLA_G0 a0_reg b0_reg Gnd nfet w=0.9u l=0.18u
++  ad=0.5184p pd=3.06u as=0.9234p ps=5.76u
+M1145 VSS CLK a_10_302# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1146 a3_reg a_161_63# VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1147 a_365_304# a_331_250# VSS Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0p ps=0u
+M1148 VDD CLK a_30_11# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1149 a_96_326# CLK a_85_378# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.3888p ps=2.52u
+M1150 XCLA_C2_B cin_reg a_204_224# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1151 C4 XCLA_C2_B XCLA_C4_0 Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1152 VSS a2_reg a_309_11# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1153 VSS XCLA_P1 a_95_164# Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1154 a_213_326# cin_in a_205_326# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.486p ps=2.88u
+M1155 a_33_164# a_2_164# a_26_164# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1156 VSS a_7_344# XCLA_C3_1 Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1157 a_186_164# XCLA_G0 XCLA_C2_B Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1158 VDD a_85_378# a0_reg VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0.5103p ps=2.88u
+M1159 a_157_326# XCLA_P0 VSS Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1160 VDD CLK a_2_164# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1161 a_398_11# b3_reg VDD VDD pfet w=0.54u l=0.18u
++  ad=0.8424p pd=4.32u as=0p ps=0u
+M1162 a_154_11# a_123_11# a_147_11# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1163 a_182_250# XCLA_G0 VDD VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1164 XCLA_P3 a_381_11# a_398_11# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1165 a_331_250# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1166 a_131_11# a_in3 a_123_11# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.486p ps=2.88u
+M1167 a_416_250# a_390_302# a_416_302# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1168 a_450_304# a_416_250# VSS Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1169 S3 a_318_88# a_335_88# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.3564p ps=2.7u
+M1170 a_85_378# a_78_326# VDD VDD pfet w=0.72u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1171 VDD a_78_326# a_85_378# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1172 VSS cin_reg a_140_326# Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1173 a_112_88# b1_reg VDD VDD pfet w=0.54u l=0.18u
++  ad=0.8424p pd=4.32u as=0p ps=0u
+M1174 a_79_11# CLK a_68_63# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.3888p ps=2.52u
+M1175 VDD a_212_88# a2_reg VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1176 a_78_326# a_47_326# a_71_326# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1177 XCLA_G3 a3_reg b3_reg Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1178 a_157_326# XCLA_P0 VDD VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1179 VDD a_33_164# a_40_227# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1180 b2_reg a_40_227# VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1181 a_205_140# a_174_140# a_198_140# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1182 XCLA_C4_1_B XCLA_C3_1 a_389_326# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.3402p ps=2.34u
+M1183 VDD CLK a_174_140# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1184 XCLA_C1_B a_95_164# S1 VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.2268p ps=1.98u
+M1185 XCLA_C2_B cin_reg a_213_164# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=1.296p ps=4.68u
+M1186 a_335_88# XCLA_P3 VSS Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1187 VDD CLK a_123_11# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1188 a_112_250# b0_reg VSS Gnd nfet w=0.54u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1189 XCLA_C2 XCLA_C2_B VDD VDD pfet w=1.08u l=0.18u
++  ad=0.486p pd=3.06u as=0p ps=0u
+M1190 a_398_11# b3_reg VSS Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1191 XCLA_P2 a2_reg a_326_11# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1192 VSS CLK a_38_11# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1193 VDD XCLA_G3 a_318_378# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.8424p ps=5.22u
+M1194 a_389_326# XCLA_P3 VSS Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1195 a_112_250# b0_reg VDD VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1196 VSS a_33_164# a_51_164# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1197 S1 XCLA_P1 a_112_164# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.2268p ps=1.98u
+M1198 VDD a_68_63# a1_reg VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1199 VSS XCLA_C3 a_318_88# Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1200 VSS a0_reg a_95_250# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1201 a_172_11# CLK a_161_63# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.3888p ps=2.52u
+M1202 a2_reg a_212_88# VSS Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1203 a_229_326# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1204 a_318_378# XCLA_G2 XCLA_C4_0_B VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.4536p ps=2.7u
+M1205 a_40_227# a_33_164# VDD VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1206 a_61_11# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1207 a_33_302# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1208 VDD a0_reg a_95_250# VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1209 a_254_250# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1210 XCLA_S2_1 XCLA_C2 S2 Gnd nfet w=0.54u l=0.18u
++  ad=0.4374p pd=3.78u as=0.3402p ps=2.34u
+M1211 VDD CLK a_2_140# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1212 VDD CLK a_390_164# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1213 a_78_326# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1214 XCLA_P2 a_309_11# a_326_11# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.8424p ps=4.32u
+M1215 VSS CLK a_213_326# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1216 XCLA_C4_0_B XCLA_P3 a_318_378# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1217 VDD CLK a_205_326# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1218 VDD a_40_250# b0_reg VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1219 VDD CLK a_228_302# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1220 S2 XCLA_C2_B XCLA_S2_0 Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.486p ps=3.96u
+M1221 VDD XCLA_P2 XCLA_S2_1 VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1222 XCLA_P1 a_95_88# a_112_88# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1223 a_331_302# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1224 XCLA_G2 a2_reg b2_reg Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1225 a_254_63# a_247_11# VDD VDD pfet w=0.72u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1226 VSS CLK a_131_11# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1227 b0_reg a_40_250# VDD VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1228 a_276_290# a_254_250# VDD VDD pfet w=1.08u l=0.18u
++  ad=0.486p pd=3.06u as=0p ps=0u
+M1229 Cout_out a_431_164# VSS Gnd nfet w=0.54u l=0.18u
++  ad=0.243p pd=1.98u as=0p ps=0u
+M1230 VSS a_424_119# S_out3 Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1231 VDD a_236_326# a_243_378# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1232 VSS a_61_11# a_79_11# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1233 VSS a_276_290# S_out0 Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1234 a_204_224# XCLA_P0 XCLA_C2_B VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1235 VSS XCLA_S2_1 XCLA_S2_0 Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1236 b3_reg a_254_63# VDD VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1237 VSS a_95_250# XCLA_G0 Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1238 VDD a_276_290# S_out0 VDD pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.5832p ps=3.24u
+M1239 VDD a_40_227# b2_reg VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1240 VSS a_421_164# a_439_164# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1241 a_424_119# CLK a_436_142# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0p ps=0u
+M1242 VDD a_33_302# a_40_250# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1243 a_240_11# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1244 VDD XCLA_G3 a_381_378# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1245 a_10_140# b_in1 a_2_140# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.486p ps=2.88u
+M1246 VSS XCLA_P2 XCLA_S2_1 Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1247 a_276_290# CLK a_288_304# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0p ps=0u
+M1248 a0_reg a_85_378# VDD VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1249 XCLA_C2_B XCLA_P0 a_204_224# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1250 XCLA_C4_1 XCLA_C2_B C4 VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.3402p ps=2.34u
+M1251 XCLA_C3_1 XCLA_C2_B XCLA_C3 VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1252 b1_reg a_40_88# VDD VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1253 VDD CLK a_305_302# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1254 b2_reg a_40_227# VDD VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1255 VSS a_33_140# a_51_142# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1256 a_402_140# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1257 a_204_224# XCLA_G0 a_160_224# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1258 VDD a_161_63# a3_reg VDD pfet w=0.81u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1259 a_424_119# a_402_88# VDD VDD pfet w=1.08u l=0.18u
++  ad=0.486p pd=3.06u as=0p ps=0u
+M1260 XCLA_G1 a_95_88# b1_reg VDD pfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1261 a_353_281# a_331_250# VDD VDD pfet w=1.08u l=0.18u
++  ad=0.486p pd=3.06u as=0p ps=0u
+M1262 a_416_250# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1263 C4 XCLA_C2 XCLA_C4_0 VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1264 a_26_140# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1265 VDD a_247_11# a_254_63# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1266 b0_reg a_95_250# XCLA_P0 Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1267 VSS XCLA_G0 XCLA_C1_B Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1268 a_223_142# CLK a_212_88# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.3888p ps=2.52u
+M1269 a_33_302# a_2_302# a_26_302# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1270 a_40_250# a_33_302# VDD VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1271 a_254_302# CLK VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1272 VSS a_353_281# S_out2 Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1273 XCLA_G1 a1_reg b1_reg Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1274 VSS a_154_11# a_172_11# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1275 XCLA_P0 a0_reg a_112_250# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1276 VDD a_353_281# S_out2 VDD pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.5832p ps=3.24u
+M1277 VDD CLK a_390_302# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1278 VSS CLK a_10_140# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1279 a_402_88# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1280 VSS CLK a_236_302# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.567p ps=3.06u
+M1281 a_55_326# a_in0 a_47_326# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.486p ps=2.88u
+M1282 a_51_304# CLK a_40_250# Gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.3888p ps=2.52u
+M1283 a_112_164# XCLA_C1_B VDD VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1284 Cout_out a_431_164# VDD VDD pfet w=1.08u l=0.18u
++  ad=0.486p pd=3.06u as=0p ps=0u
+M1285 a_353_281# CLK a_365_304# Gnd nfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0p ps=0u
+M1286 a_213_164# XCLA_P0 a_186_164# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1287 XCLA_P0 cin_reg S0 VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1288 a_438_290# a_416_250# VDD VDD pfet w=1.08u l=0.18u
++  ad=0.486p pd=3.06u as=0p ps=0u
+M1289 VDD a3_reg a_381_11# VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1290 b3_reg a_254_63# VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1291 a_326_11# b2_reg VDD VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1292 a_10_164# b_in2 a_2_164# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.486p ps=2.88u
+M1293 a_33_140# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1294 b0_reg a_40_250# VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1295 a_236_302# S0 a_228_302# Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0.486p ps=2.88u
+M1296 VSS a_438_290# S_out1 Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1297 a_33_164# CLK VDD VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1298 VDD XCLA_P1 a_95_164# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1299 VDD a_421_164# a_431_164# VDD pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.5832p ps=3.24u
+M1300 a_335_88# XCLA_P3 VDD VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 S0 a_140_326# 0.26fF
+C1 S1 XCLA_G1 0.13fF
+C2 b1_reg a_40_88# 0.07fF
+C3 VDD S2 0.36fF
+C4 a_96_326# XCLA_G2 0.00fF
+C5 VSS a_421_164# 0.08fF
+C6 CLK XCLA_G3 0.16fF
+C7 b3_reg XCLA_G3 0.42fF
+C8 VDD XCLA_C4_0_B 0.25fF
+C9 a_140_326# a_78_326# 0.26fF
+C10 XCLA_C3_1 XCLA_P0 0.12fF
+C11 XCLA_C3_1 a_305_302# 0.01fF
+C12 a_2_140# XCLA_S2_1 0.10fF
+C13 a_254_250# S_out0 0.24fF
+C14 a_71_326# XCLA_G2 0.00fF
+C15 VDD a_318_378# 0.44fF
+C16 VDD a_140_326# 0.30fF
+C17 CLK a_212_88# 0.63fF
+C18 a_47_326# a_78_326# 0.07fF
+C19 VSS a_353_281# 0.08fF
+C20 VSS a_2_302# 0.08fF
+C21 a1_reg XCLA_P2 0.12fF
+C22 VSS XCLA_C2_B 0.33fF
+C23 a_331_250# CLK 0.38fF
+C24 VDD a_161_63# 0.35fF
+C25 XCLA_C3_1 XCLA_G2 0.94fF
+C26 a_438_290# CLK 0.28fF
+C27 VSS a_335_88# 0.09fF
+C28 a_254_250# a_228_302# 0.10fF
+C29 VDD a_47_326# 0.22fF
+C30 b3_reg a_381_11# 0.60fF
+C31 a_2_164# b_in2 0.09fF
+C32 VDD a_112_164# 0.22fF
+C33 a_40_227# XCLA_S2_1 0.01fF
+C34 CLK a_61_11# 0.46fF
+C35 XCLA_C3_1 a_318_88# 0.16fF
+C36 a_2_164# VSS 0.08fF
+C37 a_33_302# b0_reg 0.25fF
+C38 XCLA_C2 XCLA_P3 0.11fF
+C39 VSS S1 0.09fF
+C40 a_85_378# a0_reg 0.07fF
+C41 VSS a_243_378# 0.08fF
+C42 XCLA_C2 C4 0.17fF
+C43 VSS b_in1 0.02fF
+C44 a_390_302# CLK 0.24fF
+C45 XCLA_C4_1 XCLA_G3 0.44fF
+C46 a_2_164# a_33_164# 0.07fF
+C47 a_416_250# S_out1 0.24fF
+C48 VDD a_154_11# 0.42fF
+C49 b2_reg a_254_63# 0.08fF
+C50 VSS a_2_140# 0.08fF
+C51 S3 XCLA_P3 0.65fF
+C52 XCLA_C4_0 XCLA_P3 0.17fF
+C53 a_33_140# CLK 0.43fF
+C54 C4 XCLA_S2_1 0.01fF
+C55 XCLA_C1_B XCLA_P0 0.28fF
+C56 b2_reg XCLA_P2 0.57fF
+C57 C4 XCLA_C4_0 0.77fF
+C58 a2_reg XCLA_P3 0.09fF
+C59 XCLA_G2 a_in0 0.00fF
+C60 a_204_224# XCLA_C2_B 1.32fF
+C61 XCLA_P2 a_326_11# 0.28fF
+C62 XCLA_P0 a_95_250# 0.11fF
+C63 XCLA_P0 XCLA_S2_1 0.00fF
+C64 a_305_302# XCLA_S2_1 0.13fF
+C65 a1_reg a_61_11# 0.26fF
+C66 a_95_88# a_33_140# 0.29fF
+C67 XCLA_C2 XCLA_G2 0.44fF
+C68 XCLA_G1 XCLA_P0 0.69fF
+C69 S2 XCLA_C2_B 0.40fF
+C70 XCLA_C1_B a_160_224# 0.15fF
+C71 XCLA_C3_1 XCLA_S2_0 0.12fF
+C72 S_out3 CLK 0.40fF
+C73 cin_reg a0_reg 0.00fF
+C74 a_424_119# XCLA_G3 0.21fF
+C75 XCLA_P2 a_68_63# 0.06fF
+C76 XCLA_C2 a_318_88# 0.06fF
+C77 VSS a_40_227# 0.08fF
+C78 VDD a_205_140# 0.37fF
+C79 XCLA_G2 cin_in 0.00fF
+C80 VDD a3_reg 0.47fF
+C81 CLK a_123_11# 0.55fF
+C82 a_247_11# a_216_11# 0.07fF
+C83 XCLA_G1 a_160_224# 0.75fF
+C84 XCLA_C3_1 CLK 0.22fF
+C85 S2 S1 0.08fF
+C86 XCLA_C4_1 a_390_302# 0.12fF
+C87 XCLA_C1_B b0_reg 0.11fF
+C88 XCLA_C3_1 a_236_326# 0.06fF
+C89 XCLA_G2 S3 0.02fF
+C90 a_33_302# CLK 0.43fF
+C91 a_78_326# a_85_378# 0.82fF
+C92 a_33_164# a_40_227# 0.86fF
+C93 XCLA_G2 XCLA_S2_1 0.17fF
+C94 XCLA_C4_0 XCLA_G2 0.13fF
+C95 VDD b1_reg 0.48fF
+C96 b0_reg a_95_250# 0.67fF
+C97 a_318_88# S3 0.26fF
+C98 XCLA_G2 a2_reg 0.58fF
+C99 VDD a_85_378# 0.35fF
+C100 VSS XCLA_P3 0.27fF
+C101 VDD S_out1 0.25fF
+C102 VDD XCLA_P1 0.60fF
+C103 a_247_11# a2_reg 0.06fF
+C104 VDD a_309_11# 0.42fF
+C105 VSS C4 0.08fF
+C106 a_26_164# XCLA_P2 0.02fF
+C107 a_112_250# XCLA_P0 0.29fF
+C108 cin_reg S0 0.28fF
+C109 VSS a_305_302# 0.08fF
+C110 VSS XCLA_P0 0.24fF
+C111 VDD a_40_88# 0.31fF
+C112 XCLA_C2 XCLA_S2_0 0.46fF
+C113 b_in3 a_216_11# 0.09fF
+C114 a1_reg a_123_11# 0.11fF
+C115 a_112_164# S1 0.26fF
+C116 XCLA_P1 XCLA_G0 0.19fF
+C117 CLK a_in0 0.13fF
+C118 a_68_63# a_61_11# 0.82fF
+C119 a_213_164# XCLA_S2_1 0.02fF
+C120 XCLA_C3_1 XCLA_C4_1 0.01fF
+C121 XCLA_P2 a_254_63# 0.07fF
+C122 CLK a_in2 0.22fF
+C123 VDD cin_reg 0.89fF
+C124 VSS XCLA_G2 0.39fF
+C125 a_276_290# VDD 0.32fF
+C126 XCLA_S2_0 XCLA_S2_1 0.32fF
+C127 CLK a_216_11# 0.55fF
+C128 XCLA_S2_0 XCLA_G1 0.01fF
+C129 CLK cin_in 0.16fF
+C130 a_112_250# b0_reg 0.15fF
+C131 a_78_326# a0_reg 0.25fF
+C132 a_174_140# a_212_88# 0.03fF
+C133 VSS a_247_11# 0.08fF
+C134 VSS b0_reg 0.20fF
+C135 VSS a_318_88# 0.12fF
+C136 CLK S_out2 0.14fF
+C137 VDD XCLA_C3 0.36fF
+C138 CLK S3 0.14fF
+C139 CLK XCLA_S2_1 0.13fF
+C140 VDD a0_reg 0.45fF
+C141 S_out3 a_424_119# 0.00fF
+C142 XCLA_C4_0 CLK 0.07fF
+C143 cin_reg XCLA_G0 0.59fF
+C144 S_out3 a_402_88# 0.35fF
+C145 a_in3 CLK 0.16fF
+C146 XCLA_C3_1 a_205_326# 0.06fF
+C147 a_204_224# XCLA_P0 0.09fF
+C148 VDD a_390_164# 0.23fF
+C149 XCLA_C4_0_B XCLA_P3 0.38fF
+C150 VDD a_376_140# 0.20fF
+C151 VDD a_416_250# 0.28fF
+C152 CLK a2_reg 0.11fF
+C153 XCLA_C3_1 a_157_326# 0.06fF
+C154 b3_reg a2_reg 0.11fF
+C155 b2_reg a_123_11# 0.07fF
+C156 VDD a_30_11# 0.22fF
+C157 S2 a_305_302# 0.21fF
+C158 a_431_164# CLK 0.19fF
+C159 a_95_164# XCLA_C1_B 0.29fF
+C160 a_318_378# XCLA_P3 0.20fF
+C161 a_95_88# XCLA_G1 0.24fF
+C162 a_204_224# a_160_224# 0.53fF
+C163 a0_reg XCLA_G0 0.31fF
+C164 VSS a_in1 0.02fF
+C165 a_95_164# XCLA_S2_1 0.01fF
+C166 XCLA_C4_1 XCLA_C2 0.16fF
+C167 XCLA_P1 XCLA_C2_B 0.31fF
+C168 VSS b_in3 0.02fF
+C169 a_140_326# XCLA_P0 0.52fF
+C170 a_398_11# a_381_11# 0.15fF
+C171 VSS XCLA_S2_0 0.20fF
+C172 a_326_326# XCLA_G2 0.02fF
+C173 XCLA_G1 a1_reg 0.16fF
+C174 XCLA_C4_0_B XCLA_G2 0.32fF
+C175 a_in3 a1_reg 0.02fF
+C176 VDD S0 0.16fF
+C177 XCLA_P1 S1 0.31fF
+C178 CLK b_in2 0.13fF
+C179 XCLA_P2 a_61_11# 0.06fF
+C180 VSS b_in0 0.02fF
+C181 VSS CLK 1.23fF
+C182 VSS b3_reg 0.20fF
+C183 VSS a_236_326# 0.08fF
+C184 a_140_326# XCLA_G2 0.01fF
+C185 VDD a_78_326# 0.42fF
+C186 a_318_378# XCLA_G2 0.00fF
+C187 a_438_290# XCLA_G3 0.22fF
+C188 a_381_11# XCLA_G3 0.25fF
+C189 XCLA_C2 a_186_164# 0.01fF
+C190 a_421_164# a_390_164# 0.05fF
+C191 S0 XCLA_G0 0.08fF
+C192 a3_reg a_224_11# 0.00fF
+C193 a_33_164# CLK 0.42fF
+C194 a_205_326# cin_in 0.12fF
+C195 a_213_326# XCLA_G2 0.00fF
+C196 cin_reg XCLA_C2_B 0.47fF
+C197 VSS a_95_88# 0.15fF
+C198 b2_reg a_216_11# 0.12fF
+C199 a_47_326# XCLA_G2 0.01fF
+C200 XCLA_C4_1_B VDD 0.25fF
+C201 b2_reg XCLA_C1_B 0.00fF
+C202 a_2_140# a_40_88# 0.03fF
+C203 VDD a_40_250# 0.32fF
+C204 VSS a_95_164# 0.12fF
+C205 XCLA_C2_B XCLA_C3 0.18fF
+C206 a_276_290# S1 0.04fF
+C207 cin_reg S1 0.11fF
+C208 XCLA_S2_1 a_186_164# 0.04fF
+C209 a_335_88# XCLA_C3 0.15fF
+C210 b2_reg XCLA_S2_1 0.07fF
+C211 cin_reg a_243_378# 0.10fF
+C212 VDD XCLA_G0 0.58fF
+C213 VDD Cout_out 0.27fF
+C214 a_in3 b2_reg 0.01fF
+C215 b2_reg XCLA_G1 0.10fF
+C216 a_95_164# a_33_164# 0.30fF
+C217 a3_reg XCLA_P3 0.34fF
+C218 S2 XCLA_S2_0 0.81fF
+C219 b2_reg a2_reg 1.04fF
+C220 VSS a1_reg 0.19fF
+C221 VSS a_112_88# 0.10fF
+C222 a2_reg a_326_11# 0.16fF
+C223 XCLA_C4_1 VSS 0.24fF
+C224 XCLA_P2 a_123_11# 0.06fF
+C225 S2 CLK 0.20fF
+C226 a_416_250# S1 0.06fF
+C227 XCLA_C3_1 XCLA_P2 0.14fF
+C228 a_229_326# XCLA_G2 0.00fF
+C229 a_254_250# VSS 0.08fF
+C230 VDD a_7_344# 0.28fF
+C231 a_174_140# a_in2 0.15fF
+C232 a_140_326# CLK 0.04fF
+C233 VDD a_421_164# 0.29fF
+C234 XCLA_C3_1 XCLA_G3 0.33fF
+C235 VSS a_205_326# 0.08fF
+C236 a_205_140# XCLA_G2 0.23fF
+C237 a3_reg XCLA_G2 0.08fF
+C238 VSS a_157_326# 0.09fF
+C239 XCLA_P1 XCLA_P0 0.19fF
+C240 XCLA_G2 a_331_302# 0.04fF
+C241 VSS a_186_164# 0.16fF
+C242 VSS a_424_119# 0.08fF
+C243 CLK a_161_63# 0.75fF
+C244 a_247_11# a3_reg 0.06fF
+C245 VSS b2_reg 0.24fF
+C246 VSS a_402_88# 0.08fF
+C247 a_47_326# CLK 0.63fF
+C248 a_174_140# XCLA_G1 0.11fF
+C249 XCLA_S2_1 a_313_302# 0.04fF
+C250 S0 S1 0.10fF
+C251 a_26_164# XCLA_S2_1 0.00fF
+C252 VSS a_326_11# 0.10fF
+C253 VDD a_353_281# 0.32fF
+C254 VDD a_2_302# 0.26fF
+C255 XCLA_P1 a_160_224# 0.00fF
+C256 VDD a_381_378# 0.40fF
+C257 b2_reg a_33_164# 0.25fF
+C258 VDD XCLA_C2_B 0.91fF
+C259 XCLA_G2 a_85_378# 0.01fF
+C260 a_254_63# a_216_11# 0.03fF
+C261 a_182_250# XCLA_C1_B 0.49fF
+C262 VDD a_335_88# 0.18fF
+C263 XCLA_C4_1_B a_381_378# 0.41fF
+C264 VSS a_68_63# 0.08fF
+C265 a_2_302# a_40_250# 0.03fF
+C266 XCLA_G2 a_309_11# 0.31fF
+C267 a_123_11# a_61_11# 0.03fF
+C268 a_2_164# VDD 0.27fF
+C269 CLK a_154_11# 0.47fF
+C270 a_247_11# a_309_11# 0.26fF
+C271 XCLA_P2 a_216_11# 0.06fF
+C272 XCLA_C3 XCLA_P3 0.95fF
+C273 VDD S1 0.36fF
+C274 cin_reg XCLA_P0 1.16fF
+C275 a_112_164# a_95_164# 0.15fF
+C276 a_276_290# a_305_302# 0.16fF
+C277 XCLA_C2_B XCLA_G0 0.92fF
+C278 VDD a_243_378# 0.35fF
+C279 a_376_140# XCLA_P3 0.16fF
+C280 a2_reg a_254_63# 0.04fF
+C281 b_in3 a3_reg 0.02fF
+C282 a_204_224# a_186_164# 0.07fF
+C283 C4 a_390_164# 0.17fF
+C284 XCLA_P2 XCLA_S2_1 0.16fF
+C285 VDD a_2_140# 0.24fF
+C286 cin_reg a_160_224# 0.03fF
+C287 S1 XCLA_G0 0.10fF
+C288 XCLA_P0 a0_reg 0.38fF
+C289 XCLA_P2 a2_reg 0.41fF
+C290 VSS a_174_140# 0.08fF
+C291 cin_reg XCLA_G2 0.08fF
+C292 VSS S_out0 0.11fF
+C293 a_205_140# CLK 0.41fF
+C294 CLK a3_reg 0.15fF
+C295 a3_reg b3_reg 1.25fF
+C296 XCLA_C4_0 XCLA_G3 0.24fF
+C297 a_140_326# a_157_326# 0.16fF
+C298 XCLA_C3_1 a_71_326# 0.00fF
+C299 XCLA_G2 XCLA_C3 0.74fF
+C300 XCLA_G2 a0_reg 0.07fF
+C301 VDD a_40_227# 0.38fF
+C302 b1_reg CLK 0.10fF
+C303 a_318_88# XCLA_C3 0.44fF
+C304 a_431_164# XCLA_G3 0.30fF
+C305 a0_reg b0_reg 1.19fF
+C306 VSS a_254_63# 0.08fF
+C307 VSS a_228_302# 0.08fF
+C308 CLK a_85_378# 0.67fF
+C309 S_out1 CLK 0.19fF
+C310 VSS a_398_11# 0.10fF
+C311 b2_reg a_161_63# 0.08fF
+C312 a_331_250# S_out2 0.35fF
+C313 a2_reg a_212_88# 0.07fF
+C314 b3_reg a_309_11# 0.07fF
+C315 a_331_250# XCLA_C4_0 0.12fF
+C316 b2_reg a_112_164# 0.10fF
+C317 b1_reg a_95_88# 0.67fF
+C318 VSS XCLA_P2 0.22fF
+C319 S0 XCLA_P0 0.71fF
+C320 a2_reg a_381_11# 0.01fF
+C321 VDD XCLA_P3 1.09fF
+C322 a_40_88# CLK 0.96fF
+C323 a_95_88# XCLA_P1 0.23fF
+C324 VDD C4 0.18fF
+C325 a_276_290# XCLA_S2_0 0.13fF
+C326 XCLA_C4_1_B XCLA_P3 0.41fF
+C327 a_353_281# S1 0.09fF
+C328 b2_reg a_154_11# 0.04fF
+C329 S1 XCLA_C2_B 0.20fF
+C330 XCLA_P1 a_95_164# 0.49fF
+C331 VSS XCLA_G3 0.30fF
+C332 VDD XCLA_P0 0.85fF
+C333 VDD a_305_302# 0.22fF
+C334 b1_reg a1_reg 1.16fF
+C335 S0 a_191_306# 0.01fF
+C336 S0 XCLA_G2 0.07fF
+C337 b1_reg a_112_88# 0.15fF
+C338 a_in1 a_30_11# 0.15fF
+C339 cin_reg CLK 0.29fF
+C340 a_276_290# CLK 0.32fF
+C341 cin_reg a_236_326# 0.25fF
+C342 XCLA_C3_1 a_in0 0.02fF
+C343 XCLA_P1 a1_reg 0.34fF
+C344 XCLA_G2 a_78_326# 0.01fF
+C345 XCLA_P1 a_112_88# 0.29fF
+C346 VSS a_212_88# 0.08fF
+C347 VDD a_160_224# 0.95fF
+C348 XCLA_P0 XCLA_G0 0.74fF
+C349 XCLA_C3_1 XCLA_C2 0.35fF
+C350 VDD XCLA_G2 0.85fF
+C351 CLK a0_reg 0.14fF
+C352 VSS a_331_250# 0.08fF
+C353 VSS a_438_290# 0.08fF
+C354 VSS a_381_11# 0.15fF
+C355 CLK a_390_164# 0.33fF
+C356 CLK a_376_140# 0.40fF
+C357 XCLA_C3_1 cin_in 0.01fF
+C358 VDD a_247_11# 0.42fF
+C359 a_2_140# b_in1 0.09fF
+C360 b2_reg a3_reg 0.13fF
+C361 VDD b0_reg 0.50fF
+C362 VDD a_318_88# 0.27fF
+C363 a_416_250# CLK 0.75fF
+C364 VSS a_61_11# 0.08fF
+C365 CLK a_30_11# 0.67fF
+C366 a_160_224# XCLA_G0 0.00fF
+C367 a3_reg a_326_11# 0.06fF
+C368 a_in3 a_123_11# 0.13fF
+C369 XCLA_C3_1 XCLA_S2_1 0.30fF
+C370 XCLA_C3_1 XCLA_C4_0 0.22fF
+C371 a_33_302# a_95_250# 0.29fF
+C372 a_40_250# b0_reg 0.07fF
+C373 VSS a_390_302# 0.08fF
+C374 b2_reg b1_reg 0.22fF
+C375 b0_reg XCLA_G0 0.61fF
+C376 XCLA_P1 a_186_164# 0.20fF
+C377 a_2_164# a_40_227# 0.03fF
+C378 b2_reg XCLA_P1 0.35fF
+C379 b2_reg a_309_11# 0.60fF
+C380 XCLA_C4_0_B XCLA_G3 0.43fF
+C381 VSS a_33_140# 0.08fF
+C382 XCLA_P2 a_161_63# 0.06fF
+C383 a_353_281# XCLA_P3 0.17fF
+C384 a_326_11# a_309_11# 0.15fF
+C385 a_381_378# XCLA_P3 0.40fF
+C386 XCLA_C2_B XCLA_P3 0.13fF
+C387 S0 CLK 0.27fF
+C388 a_276_290# a_254_250# 0.42fF
+C389 a_335_88# XCLA_P3 0.11fF
+C390 XCLA_G2 a_7_344# 0.36fF
+C391 C4 XCLA_C2_B 0.19fF
+C392 VDD XCLA_S2_0 0.59fF
+C393 XCLA_C4_1 a_390_164# 0.20fF
+C394 CLK a_78_326# 0.46fF
+C395 VSS S_out3 0.11fF
+C396 a_174_140# a_205_140# 0.07fF
+C397 cin_reg a_205_326# 0.12fF
+C398 XCLA_C2_B XCLA_P0 0.72fF
+C399 S1 XCLA_P3 0.06fF
+C400 cin_reg a_157_326# 0.10fF
+C401 XCLA_P2 a_154_11# 0.06fF
+C402 VSS a_123_11# 0.08fF
+C403 cin_reg a_186_164# 0.00fF
+C404 VDD CLK 4.01fF
+C405 XCLA_C2 XCLA_S2_1 0.34fF
+C406 XCLA_C3_1 VSS 0.33fF
+C407 VDD b3_reg 0.53fF
+C408 XCLA_C2 XCLA_C4_0 0.33fF
+C409 VDD a_236_326# 0.42fF
+C410 XCLA_S2_0 XCLA_G0 0.02fF
+C411 XCLA_C2 XCLA_G1 0.14fF
+C412 VSS a_33_302# 0.08fF
+C413 XCLA_C2_B a_160_224# 0.53fF
+C414 a_174_140# b1_reg 0.06fF
+C415 S1 XCLA_P0 0.00fF
+C416 XCLA_C2 a2_reg 0.00fF
+C417 a_305_302# S1 0.11fF
+C418 XCLA_G1 a_in2 0.06fF
+C419 a_40_250# CLK 0.96fF
+C420 XCLA_C1_B XCLA_S2_1 0.01fF
+C421 VDD a_95_88# 0.37fF
+C422 XCLA_C2_B XCLA_G2 0.18fF
+C423 CLK XCLA_G0 0.18fF
+C424 XCLA_G2 a_335_88# 0.19fF
+C425 a3_reg a_254_63# 0.06fF
+C426 S1 a_160_224# 0.11fF
+C427 a_398_11# a3_reg 0.16fF
+C428 XCLA_C2_B a_318_88# 0.01fF
+C429 XCLA_G1 XCLA_S2_1 0.07fF
+C430 a_376_140# a_402_88# 0.24fF
+C431 VDD a_95_164# 0.37fF
+C432 a_318_88# a_335_88# 0.16fF
+C433 S1 XCLA_G2 0.06fF
+C434 XCLA_P2 a3_reg 0.11fF
+C435 XCLA_G2 a_243_378# 0.01fF
+C436 VDD a1_reg 0.62fF
+C437 a_254_250# S0 0.06fF
+C438 VSS a_in0 0.02fF
+C439 VDD a_112_88# 0.20fF
+C440 a_68_63# a_30_11# 0.03fF
+C441 XCLA_C4_1 VDD 0.57fF
+C442 VSS XCLA_C2 0.22fF
+C443 a3_reg XCLA_G3 0.51fF
+C444 XCLA_C3_1 S2 0.05fF
+C445 XCLA_C4_1_B XCLA_C4_1 0.15fF
+C446 a_276_290# S_out0 0.09fF
+C447 VSS a_in2 0.02fF
+C448 XCLA_C3_1 a_326_326# 0.01fF
+C449 S0 a_157_326# 0.22fF
+C450 a_421_164# CLK 0.54fF
+C451 XCLA_P2 a_309_11# 0.15fF
+C452 VSS a_216_11# 0.08fF
+C453 XCLA_C3_1 XCLA_C4_0_B 0.07fF
+C454 VSS cin_in 0.02fF
+C455 a_254_250# VDD 0.28fF
+C456 a_55_326# XCLA_G2 0.00fF
+C457 VSS XCLA_C1_B 0.19fF
+C458 a_205_140# a_212_88# 0.83fF
+C459 C4 XCLA_P3 0.06fF
+C460 XCLA_S2_0 XCLA_C2_B 0.13fF
+C461 a_112_250# a_95_250# 0.15fF
+C462 b_in2 XCLA_S2_1 0.00fF
+C463 VSS S_out2 0.11fF
+C464 VSS a_95_250# 0.15fF
+C465 VSS S3 0.08fF
+C466 XCLA_C3_1 a_140_326# 0.06fF
+C467 VSS XCLA_S2_1 0.32fF
+C468 VSS XCLA_C4_0 0.22fF
+C469 VDD a_205_326# 0.22fF
+C470 S_out1 XCLA_G3 0.10fF
+C471 a_in3 VSS 0.02fF
+C472 a_213_164# S1 0.01fF
+C473 VSS XCLA_G1 0.22fF
+C474 a_2_302# b_in0 0.09fF
+C475 a_2_302# CLK 0.52fF
+C476 a_353_281# CLK 0.51fF
+C477 cin_reg a_182_250# 0.13fF
+C478 VDD a_157_326# 0.21fF
+C479 VSS a2_reg 0.19fF
+C480 a_254_250# XCLA_G0 0.05fF
+C481 a3_reg a_381_11# 0.87fF
+C482 XCLA_C3_1 a_213_326# 0.00fF
+C483 a_161_63# a_123_11# 0.03fF
+C484 XCLA_S2_0 S1 0.06fF
+C485 VDD a_424_119# 0.31fF
+C486 VDD b2_reg 0.67fF
+C487 a_33_164# XCLA_S2_1 0.01fF
+C488 VDD a_402_88# 0.26fF
+C489 a_431_164# VSS 0.08fF
+C490 XCLA_C3_1 a_47_326# 0.09fF
+C491 VDD a_326_11# 0.22fF
+C492 a_2_164# CLK 0.48fF
+C493 S1 CLK 0.58fF
+C494 XCLA_G2 XCLA_P3 0.40fF
+C495 a_186_164# XCLA_G0 0.20fF
+C496 CLK b_in1 0.13fF
+C497 CLK a_243_378# 0.81fF
+C498 a_438_290# S_out1 0.09fF
+C499 VDD a_68_63# 0.35fF
+C500 a_236_326# a_243_378# 0.82fF
+C501 XCLA_C2 S2 0.17fF
+C502 a_160_224# XCLA_P0 0.04fF
+C503 a_154_11# a_123_11# 0.07fF
+C504 a_318_88# XCLA_P3 0.59fF
+C505 a_2_140# CLK 0.52fF
+C506 a_191_306# XCLA_P0 0.01fF
+C507 XCLA_P0 XCLA_G2 0.07fF
+C508 a_305_302# XCLA_G2 0.00fF
+C509 a_204_224# XCLA_G1 0.37fF
+C510 XCLA_P2 a_30_11# 0.07fF
+C511 VSS b_in2 0.02fF
+C512 VSS a_112_250# 0.10fF
+C513 a_95_164# S1 0.19fF
+C514 XCLA_P0 b0_reg 0.68fF
+C515 XCLA_G1 a_182_140# 0.02fF
+C516 S2 XCLA_S2_1 0.71fF
+C517 b1_reg a_33_140# 0.25fF
+C518 XCLA_C3_1 a_229_326# 0.00fF
+C519 a_47_326# a_in0 0.09fF
+C520 XCLA_C4_1 XCLA_C2_B 0.45fF
+C521 a_254_326# XCLA_G2 0.00fF
+C522 XCLA_C4_0_B XCLA_C4_0 0.15fF
+C523 VSS a_33_164# 0.08fF
+C524 VDD a_174_140# 0.20fF
+C525 a_416_250# XCLA_G3 0.02fF
+C526 VDD S_out0 0.25fF
+C527 S0 a_182_250# 0.05fF
+C528 a_51_164# XCLA_S2_1 0.00fF
+C529 S0 a_228_302# 0.38fF
+C530 a_40_227# CLK 0.98fF
+C531 a3_reg a_240_11# 0.00fF
+C532 XCLA_C4_1 S1 0.10fF
+C533 XCLA_G2 a_318_88# 0.14fF
+C534 a_33_140# a_40_88# 0.83fF
+C535 a_112_164# XCLA_C1_B 0.06fF
+C536 XCLA_G0 S_out0 0.29fF
+C537 a_254_250# S1 0.11fF
+C538 VDD a_182_250# 0.39fF
+C539 a_112_164# XCLA_S2_1 0.02fF
+C540 VDD a_228_302# 0.22fF
+C541 VDD a_254_63# 0.35fF
+C542 XCLA_C2_B a_186_164# 0.08fF
+C543 a_438_290# a_416_250# 0.42fF
+C544 CLK XCLA_P3 0.10fF
+C545 VDD a_398_11# 0.22fF
+C546 XCLA_C3_1 a_85_378# 0.06fF
+C547 b3_reg XCLA_P3 0.45fF
+C548 a_154_11# a_216_11# 0.03fF
+C549 C4 CLK 0.60fF
+C550 a_30_11# a_61_11# 0.07fF
+C551 a_205_326# a_243_378# 0.03fF
+C552 VDD XCLA_P2 0.93fF
+C553 VSS S2 0.08fF
+C554 S1 a_186_164# 0.16fF
+C555 b2_reg S1 0.30fF
+C556 XCLA_G0 a_228_302# 0.18fF
+C557 VSS XCLA_C4_0_B 0.13fF
+C558 a_305_302# CLK 0.44fF
+C559 XCLA_P0 CLK 0.11fF
+C560 a_416_250# a_390_302# 0.10fF
+C561 XCLA_S2_0 XCLA_G2 0.07fF
+C562 VSS a_140_326# 0.12fF
+C563 VDD XCLA_G3 0.70fF
+C564 a3_reg a_216_11# 0.12fF
+C565 XCLA_C4_1_B XCLA_G3 0.49fF
+C566 XCLA_C3_1 cin_reg 0.20fF
+C567 VSS a_161_63# 0.08fF
+C568 CLK XCLA_G2 0.23fF
+C569 b3_reg XCLA_G2 0.13fF
+C570 a_236_326# XCLA_G2 0.01fF
+C571 VSS a_47_326# 0.08fF
+C572 VDD a_212_88# 0.31fF
+C573 CLK b0_reg 0.10fF
+C574 CLK a_247_11# 0.42fF
+C575 a_247_11# b3_reg 0.24fF
+C576 VSS a_112_164# 0.09fF
+C577 XCLA_C4_1 XCLA_P3 0.30fF
+C578 XCLA_C3_1 XCLA_C3 0.62fF
+C579 XCLA_C4_1 C4 0.64fF
+C580 VDD a_331_250# 0.28fF
+C581 XCLA_C3_1 a0_reg 0.18fF
+C582 a_205_140# a2_reg 0.26fF
+C583 a3_reg a2_reg 0.01fF
+C584 VDD a_438_290# 0.32fF
+C585 VDD a_381_11# 0.42fF
+C586 XCLA_P2 a_7_344# 0.40fF
+C587 b2_reg a_40_227# 0.07fF
+C588 VDD a_61_11# 0.42fF
+C589 XCLA_P1 XCLA_C1_B 1.03fF
+C590 VSS a_154_11# 0.08fF
+C591 b1_reg XCLA_G1 0.63fF
+C592 S1 S_out0 0.05fF
+C593 XCLA_P1 XCLA_S2_1 0.07fF
+C594 VDD a_390_302# 0.22fF
+C595 XCLA_P1 XCLA_G1 0.31fF
+C596 a_in1 CLK 0.22fF
+C597 a2_reg a_309_11# 0.81fF
+C598 b_in3 CLK 0.16fF
+C599 XCLA_P2 a_26_302# 0.02fF
+C600 XCLA_C4_0_B a_318_378# 0.41fF
+C601 a_421_164# XCLA_G3 0.02fF
+C602 a_2_302# XCLA_P2 0.02fF
+C603 a_205_326# XCLA_P0 0.03fF
+C604 VDD a_33_140# 0.37fF
+C605 XCLA_S2_0 CLK 0.07fF
+C606 XCLA_P2 a_26_140# 0.02fF
+C607 XCLA_S2_0 a_236_326# 0.21fF
+C608 XCLA_P0 a_157_326# 0.06fF
+C609 XCLA_P0 a_186_164# 0.00fF
+C610 cin_reg cin_in 0.10fF
+C611 VSS a_205_140# 0.08fF
+C612 VSS a3_reg 0.20fF
+C613 XCLA_C3_1 S0 0.14fF
+C614 cin_reg XCLA_C1_B 0.00fF
+C615 XCLA_C2 XCLA_C3 0.11fF
+C616 a_2_164# XCLA_P2 0.02fF
+C617 CLK b_in0 0.13fF
+C618 CLK b3_reg 0.10fF
+C619 a_236_326# CLK 0.57fF
+C620 XCLA_C2 a_390_164# 0.06fF
+C621 VDD S_out3 0.24fF
+C622 cin_reg XCLA_S2_1 0.00fF
+C623 XCLA_C3_1 a_78_326# 0.06fF
+C624 a_205_326# XCLA_G2 0.01fF
+C625 cin_reg XCLA_G1 0.46fF
+C626 VSS b1_reg 0.20fF
+C627 XCLA_G3 a_436_142# 0.02fF
+C628 XCLA_G2 a_157_326# 0.02fF
+C629 XCLA_C1_B a0_reg 0.12fF
+C630 VDD a_123_11# 0.22fF
+C631 a_2_140# XCLA_P2 0.02fF
+C632 VSS a_85_378# 0.08fF
+C633 VSS S_out1 0.11fF
+C634 b2_reg XCLA_G2 0.45fF
+C635 XCLA_C3_1 VDD 0.72fF
+C636 S3 XCLA_C3 0.16fF
+C637 a0_reg a_95_250# 0.76fF
+C638 VSS XCLA_P1 0.17fF
+C639 VDD a_33_302# 0.39fF
+C640 VSS a_309_11# 0.15fF
+C641 b2_reg a_247_11# 0.04fF
+C642 XCLA_C3_1 XCLA_C4_1_B 0.27fF
+C643 XCLA_G2 a_326_11# 0.02fF
+C644 S3 a_376_140# 0.15fF
+C645 a2_reg XCLA_C3 0.26fF
+C646 a_353_281# a_331_250# 0.39fF
+C647 a_33_302# a_40_250# 0.83fF
+C648 VSS a_40_88# 0.08fF
+C649 a1_reg CLK 0.21fF
+C650 a_161_63# a_154_11# 0.82fF
+C651 a_331_250# S1 0.04fF
+C652 XCLA_C4_1 CLK 0.23fF
+C653 VSS cin_reg 0.30fF
+C654 S0 XCLA_C1_B 0.11fF
+C655 a_95_88# a1_reg 0.83fF
+C656 a_276_290# VSS 0.08fF
+C657 a_95_88# a_112_88# 0.15fF
+C658 a_398_11# XCLA_P3 0.28fF
+C659 b2_reg b_in3 0.01fF
+C660 a_254_250# CLK 0.84fF
+C661 XCLA_C3_1 a_7_344# 0.36fF
+C662 VDD XCLA_C2 0.61fF
+C663 S1 a_390_302# 0.36fF
+C664 VSS XCLA_C3 0.10fF
+C665 a_112_250# a0_reg 0.10fF
+C666 a_182_250# XCLA_P0 0.33fF
+C667 VSS a0_reg 0.30fF
+C668 a_205_326# CLK 0.57fF
+C669 VDD a_216_11# 0.22fF
+C670 VSS a_390_164# 0.08fF
+C671 VSS a_376_140# 0.08fF
+C672 a_161_63# a3_reg 0.06fF
+C673 a_205_326# a_236_326# 0.07fF
+C674 CLK a_157_326# 0.04fF
+C675 VDD XCLA_C1_B 0.63fF
+C676 VSS a_416_250# 0.08fF
+C677 VSS a_30_11# 0.08fF
+C678 a1_reg a_112_88# 0.12fF
+C679 VDD S_out2 0.25fF
+C680 CLK a_424_119# 0.66fF
+C681 a_10_164# XCLA_S2_1 0.00fF
+C682 b2_reg CLK 0.33fF
+C683 b2_reg b3_reg 0.23fF
+C684 XCLA_C2 XCLA_G0 0.39fF
+C685 VDD a_95_250# 0.39fF
+C686 CLK a_402_88# 0.34fF
+C687 VDD S3 0.14fF
+C688 VDD XCLA_S2_1 0.97fF
+C689 VDD XCLA_C4_0 0.57fF
+C690 VDD XCLA_G1 0.34fF
+C691 XCLA_P3 XCLA_G3 0.22fF
+C692 b3_reg a_326_11# 0.11fF
+C693 VDD a2_reg 0.64fF
+C694 a_2_140# a_33_140# 0.07fF
+C695 XCLA_C1_B XCLA_G0 0.38fF
+C696 XCLA_C3_1 a_381_378# 0.00fF
+C697 a_2_302# a_33_302# 0.07fF
+C698 XCLA_C3_1 XCLA_C2_B 0.57fF
+C699 cin_reg a_204_224# 0.26fF
+C700 b2_reg a_95_88# 0.00fF
+C701 CLK a_68_63# 0.67fF
+C702 a_431_164# VDD 0.36fF
+C703 a_47_326# a_85_378# 0.03fF
+C704 a_247_11# a_254_63# 0.82fF
+C705 a_95_250# XCLA_G0 0.24fF
+C706 a3_reg a_154_11# 0.25fF
+C707 XCLA_S2_1 XCLA_G0 0.12fF
+C708 XCLA_G1 XCLA_G0 0.19fF
+C709 b2_reg a_95_164# 0.06fF
+C710 XCLA_P2 XCLA_G2 0.55fF
+C711 a_112_164# XCLA_P1 0.07fF
+C712 XCLA_C4_1 a_398_302# 0.02fF
+C713 XCLA_C3_1 S1 0.06fF
+C714 VSS S0 0.12fF
+C715 XCLA_P2 a_247_11# 0.04fF
+C716 XCLA_C3_1 a_243_378# 0.06fF
+C717 a_381_11# XCLA_P3 0.15fF
+C718 b2_reg a1_reg 0.31fF
+C719 a_431_164# Cout_out 0.12fF
+C720 cin_reg a_140_326# 0.38fF
+C721 VSS a_78_326# 0.08fF
+C722 XCLA_G2 XCLA_G3 0.21fF
+C723 a_331_250# a_305_302# 0.24fF
+C724 VDD a_112_250# 0.21fF
+C725 a_174_140# CLK 0.52fF
+C726 CLK S_out0 0.21fF
+C727 VSS VDD 1.44fF
+C728 a_140_326# a0_reg 0.07fF
+C729 a1_reg a_68_63# 0.07fF
+C730 XCLA_C3_1 a_55_326# 0.00fF
+C731 XCLA_C4_1_B VSS 0.13fF
+C732 XCLA_C2 XCLA_C2_B 2.25fF
+C733 VSS a_40_250# 0.08fF
+C734 VDD a_33_164# 0.45fF
+C735 a_331_250# XCLA_G2 0.18fF
+C736 VSS XCLA_G0 0.17fF
+C737 VSS Cout_out 0.10fF
+C738 XCLA_C1_B XCLA_C2_B 0.08fF
+C739 a_431_164# a_421_164# 0.86fF
+C740 a_353_281# S_out2 0.00fF
+C741 CLK a_254_63# 0.63fF
+C742 CLK a_228_302# 0.29fF
+C743 XCLA_C2 S1 0.01fF
+C744 a3_reg a_309_11# 0.06fF
+C745 b3_reg a_254_63# 0.07fF
+C746 a_398_11# b3_reg 0.07fF
+C747 XCLA_C2_B XCLA_S2_1 0.56fF
+C748 a_424_119# a_402_88# 0.39fF
+C749 XCLA_C4_0 XCLA_C2_B 0.01fF
+C750 S3 a_335_88# 0.25fF
+C751 XCLA_G1 XCLA_C2_B 0.51fF
+C752 XCLA_C1_B S1 0.59fF
+C753 XCLA_P2 CLK 1.32fF
+C754 b2_reg a_326_11# 0.07fF
+C755 XCLA_C2_B a2_reg 0.00fF
+C756 XCLA_P2 b3_reg 0.09fF
+C757 b1_reg XCLA_P1 0.62fF
+C758 S1 S_out2 0.05fF
+C759 a_439_164# XCLA_G3 0.03fF
+C760 a_2_164# XCLA_S2_1 0.02fF
+C761 VDD a_204_224# 0.48fF
+C762 XCLA_C3_1 XCLA_P3 0.49fF
+C763 S1 XCLA_S2_1 0.18fF
+C764 XCLA_C4_0 S1 0.06fF
+C765 VSS a_7_344# 0.15fF
+C766 a_398_11# Gnd 0.35fF
+C767 a_326_11# Gnd 0.35fF
+C768 a_216_11# Gnd 0.73fF
+C769 a_123_11# Gnd 0.73fF
+C770 a_30_11# Gnd 0.41fF
+C771 a_381_11# Gnd 1.08fF
+C772 b3_reg Gnd 1.27fF
+C773 a3_reg Gnd 1.57fF
+C774 a_309_11# Gnd 1.08fF
+C775 a_254_63# Gnd 0.85fF
+C776 a_247_11# Gnd 1.07fF
+C777 a_161_63# Gnd 0.85fF
+C778 a_154_11# Gnd 1.07fF
+C779 a_68_63# Gnd 0.85fF
+C780 a_61_11# Gnd 1.07fF
+C781 a_335_88# Gnd 0.35fF
+C782 a2_reg Gnd 1.43fF
+C783 a_112_88# Gnd 0.35fF
+C784 a_402_88# Gnd 0.74fF
+C785 a_424_119# Gnd 0.76fF
+C786 a_376_140# Gnd 0.77fF
+C787 S3 Gnd 0.68fF
+C788 a_318_88# Gnd 0.88fF
+C789 XCLA_C3 Gnd 1.26fF
+C790 a_212_88# Gnd 0.85fF
+C791 a_205_140# Gnd 0.80fF
+C792 a_174_140# Gnd 0.73fF
+C793 a_95_88# Gnd 1.08fF
+C794 b1_reg Gnd 1.33fF
+C795 a1_reg Gnd 1.47fF
+C796 a_40_88# Gnd 0.02fF
+C797 a_33_140# Gnd 0.70fF
+C798 a_2_140# Gnd 0.72fF
+C799 a_186_164# Gnd 0.38fF
+C800 a_390_164# Gnd 0.74fF
+C801 C4 Gnd 1.03fF
+C802 a_204_224# Gnd 0.70fF
+C803 a_160_224# Gnd 0.40fF
+C804 a_112_164# Gnd 0.46fF
+C805 b2_reg Gnd 1.50fF
+C806 a_2_164# Gnd 0.68fF
+C807 a_431_164# Gnd 0.34fF
+C808 a_421_164# Gnd 0.93fF
+C809 XCLA_C2 Gnd 0.30fF
+C810 XCLA_C2_B Gnd 3.85fF
+C811 XCLA_G1 Gnd 0.19fF
+C812 a_95_164# Gnd 0.97fF
+C813 XCLA_P1 Gnd 2.15fF
+C814 a_40_227# Gnd 0.11fF
+C815 a_33_164# Gnd 0.62fF
+C816 a_182_250# Gnd 0.29fF
+C817 XCLA_C1_B Gnd 1.74fF
+C818 a_112_250# Gnd 0.35fF
+C819 a_416_250# Gnd 0.81fF
+C820 a_438_290# Gnd 0.70fF
+C821 a_390_302# Gnd 0.68fF
+C822 S1 Gnd 1.14fF
+C823 a_331_250# Gnd 0.74fF
+C824 a_353_281# Gnd 0.76fF
+C825 a_305_302# Gnd 0.77fF
+C826 S2 Gnd 0.98fF
+C827 a_254_250# Gnd 0.81fF
+C828 a_276_290# Gnd 0.70fF
+C829 a_228_302# Gnd 0.68fF
+C830 XCLA_G0 Gnd 2.07fF
+C831 a_95_250# Gnd 1.08fF
+C832 b0_reg Gnd 1.33fF
+C833 a_40_250# Gnd 0.42fF
+C834 a_33_302# Gnd -0.52fF
+C835 a_2_302# Gnd -0.05fF
+C836 XCLA_C4_1 Gnd 1.33fF
+C837 a_381_378# Gnd 0.20fF
+C838 XCLA_C4_0 Gnd 1.30fF
+C839 a_318_378# Gnd 0.20fF
+C840 XCLA_S2_0 Gnd 1.51fF
+C841 a_205_326# Gnd 0.73fF
+C842 S0 Gnd 1.00fF
+C843 a_157_326# Gnd 0.35fF
+C844 a0_reg Gnd 1.54fF
+C845 a_47_326# Gnd 0.73fF
+C846 XCLA_C4_1_B Gnd 0.87fF
+C847 XCLA_C3_1 Gnd 0.56fF
+C848 XCLA_C4_0_B Gnd 0.87fF
+C849 XCLA_G3 Gnd 1.95fF
+C850 XCLA_P3 Gnd 2.94fF
+C851 XCLA_S2_1 Gnd 0.57fF
+C852 a_243_378# Gnd 0.85fF
+C853 a_236_326# Gnd 1.07fF
+C854 a_140_326# Gnd 0.88fF
+C855 XCLA_P0 Gnd 2.60fF
+C856 cin_reg Gnd 2.48fF
+C857 a_85_378# Gnd 0.85fF
+C858 a_78_326# Gnd 0.23fF
+C859 a_7_344# Gnd 0.86fF
+C860 XCLA_G2 Gnd 0.50fF
+C861 XCLA_P2 Gnd 0.56fF
+C862 b_in3 Gnd 0.15fF
+C863 a_in3 Gnd 0.01fF
+C864 a_in1 Gnd 0.01fF
+C865 S_out3 Gnd 0.01fF
+C866 a_in2 Gnd 0.09fF
+C867 b_in1 Gnd 0.22fF
+C868 Cout_out Gnd 0.01fF
+C869 b_in2 Gnd 0.22fF
+C870 S_out1 Gnd 0.01fF
+C871 S_out2 Gnd 0.01fF
+C872 S_out0 Gnd 0.08fF
+C873 b_in0 Gnd -0.05fF
+C874 cin_in Gnd 0.16fF
+C875 a_in0 Gnd 0.22fF
+C876 VSS Gnd 1.42fF
+C877 CLK Gnd -14.45fF
+C878 VDD Gnd 3.15fF
+.ends
+

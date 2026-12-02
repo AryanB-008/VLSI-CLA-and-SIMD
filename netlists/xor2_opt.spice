@@ -1,0 +1,34 @@
+XOR2_OPT
+
+.include '../TSMC_180nm.txt'
+
+* Stage 4: 8T Transmission-Gate XOR Gate
+.subckt XOR2_OPT A B Y VDD VSS
+MP_INVA A_BAR A VDD VDD CMOSP W=0.72u L=0.18u AD=0.324p AS=0p PD=2.34u PS=0u
+MN_INVA A_BAR A VSS VSS CMOSN W=0.36u L=0.18u AD=0.162p AS=0.1944p PD=1.62u PS=1.8u
+MP_INVB B_BAR B VDD VDD CMOSP W=0.36u L=0.18u AD=0.1944p AS=0.1944p PD=1.8u PS=1.8u
+MN_INVB B_BAR B VSS VSS CMOSN W=0.36u L=0.18u AD=0.1944p AS=0p PD=1.8u PS=0u
+MN_TG1 Y A_BAR B VSS CMOSN W=0.54u L=0.18u AD=0.2916p AS=0.243p PD=2.16u PS=1.98u
+MP_TG1 Y A     B VDD CMOSP W=0.72u L=0.18u AD=0p AS=0.324p PD=0u PS=2.34u
+MN_TG2 Y A     B_BAR VSS CMOSN W=0.54u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MP_TG2 Y A_BAR B_BAR VDD CMOSP W=0.72u L=0.18u AD=0.3888p AS=0p PD=2.52u PS=0u
+.ends XOR2_OPT
+
+* Testbench
+VDD VDD 0 DC 1.8
+VSS VSS 0 DC 0
+
+VA A 0 PULSE(0 1.8 0.5n 50p 50p 2n 4n)
+VB B 0 PULSE(0 1.8 1.5n 50p 50p 2n 4n)
+
+X1 A B Y VDD VSS XOR2_OPT
+CL Y 0 5f
+
+.tran 1p 5n
+
+.meas tran tpd_xor_rise TRIG v(A) VAL=0.9 RISE=1
++                       TARG v(Y) VAL=0.9 RISE=1
+.meas tran tpd_xor_fall TRIG v(B) VAL=0.9 RISE=1
++                       TARG v(Y) VAL=0.9 FALL=1
+
+.end

@@ -1,0 +1,50 @@
+* NGSPICE file created from XOR2_FROM_CB.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt XOR2_FROM_CB A B_BAR Y VDD VSS
+M1000 a_19_11# B_BAR VSS Gnd nfet w=0.36u l=0.18u
++  ad=0.5184p pd=3.6u as=0.2268p ps=1.98u
+M1001 Y a_2_11# a_19_11# Gnd nfet w=0.36u l=0.18u
++  ad=0.2268p pd=1.98u as=0p ps=0u
+M1002 Y A a_19_11# VDD pfet w=0.36u l=0.18u
++  ad=0.2268p pd=1.98u as=0.2268p ps=1.98u
+M1003 VDD A a_2_11# VDD pfet w=0.36u l=0.18u
++  ad=0.2268p pd=1.98u as=0.1944p ps=1.8u
+M1004 a_19_11# B_BAR VDD VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 B_BAR A Y Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1006 VSS A a_2_11# Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1007 B_BAR a_2_11# Y VDD pfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+C0 a_19_11# B_BAR 0.14fF
+C1 VSS a_19_11# 0.09fF
+C2 B_BAR a_2_11# 0.34fF
+C3 a_19_11# Y 0.25fF
+C4 VSS a_2_11# 0.12fF
+C5 Y a_2_11# 0.19fF
+C6 B_BAR VDD 0.25fF
+C7 A a_19_11# 0.12fF
+C8 Y VDD 0.13fF
+C9 A a_2_11# 0.35fF
+C10 a_19_11# a_2_11# 0.15fF
+C11 A VDD 0.22fF
+C12 VSS B_BAR 0.09fF
+C13 B_BAR Y 0.52fF
+C14 VSS Y 0.06fF
+C15 a_19_11# VDD 0.16fF
+C16 a_2_11# VDD 0.28fF
+C17 A B_BAR 0.86fF
+C18 VSS A 0.05fF
+C19 A Y 0.11fF
+C20 a_19_11# Gnd 0.36fF
+C21 a_2_11# Gnd 0.82fF
+C22 VSS Gnd 0.26fF
+C23 Y Gnd 0.45fF
+C24 B_BAR Gnd 0.98fF
+C25 A Gnd 0.77fF
+C26 VDD Gnd 1.91fF
+.ends
+

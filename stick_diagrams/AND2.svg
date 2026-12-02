@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 580" width="680" height="580">
+  <defs>
+    <style>
+      text { font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 10px; font-weight: 500; fill: #475569; }
+      .rail-label { font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+      .gate-label { font-size: 10px; font-weight: 700; fill: #dc2626; }
+      .net-label { font-size: 9px; font-weight: 600; fill: #0f172a; }
+      .port-label { font-size: 9.5px; font-weight: 700; fill: #7e22ce; }
+      .stage-label { font-size: 9px; font-weight: 700; }
+      .legend-text { font-size: 9px; font-weight: 500; fill: #334155; }
+      .desc-text { font-size: 9px; font-weight: 500; fill: #64748b; }
+      .halo { paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.5px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="580" fill="#ffffff" />
+
+  
+  <text x="340.0" y="22" text-anchor="middle" class="title">AND2 (Standard 2-Input AND Gate)</text>
+  <text x="340.0" y="38" text-anchor="middle" class="sub">6T — Static CMOS NAND2 + High-Drive Inverter | All L=0.18u</text>
+  <text x="340.0" y="52" text-anchor="middle" class="sub">Layout: 3 poly columns (A, B, NAND_OUT) — M3 ports on right boundary</text>
+
+  
+  <rect x="25" y="74" width="550" height="7" fill="#2563eb" rx="1.5" />
+  <text x="300" y="69" text-anchor="middle" class="rail-label">VDD (Metal 1)</text>
+
+  
+  <rect x="25" y="81" width="550" height="135" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2" stroke-dasharray="4,3" opacity="0.45" rx="3" />
+  <rect x="510" y="88" width="55" height="16" fill="#fef08a" rx="3" opacity="0.8" />
+  <text x="537" y="100" text-anchor="middle" class="net-label" fill="#854d0e">n-well</text>
+
+  
+  <rect x="95" y="88" width="215" height="16" fill="#fee2e2" stroke="#fca5a5" stroke-width="0.8" rx="3" />
+  <text x="202" y="100" text-anchor="middle" class="stage-label" fill="#991b1b">NAND2 Stage (MP1∥MP2, MN1–MN2)</text>
+  <rect x="335" y="88" width="130" height="16" fill="#eff6ff" stroke="#bfdbfe" stroke-width="0.8" rx="3" />
+  <text x="400" y="100" text-anchor="middle" class="stage-label" fill="#1e40af">Inverter Stage (2T)</text>
+
+  
+  <rect x="148" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="160" y="124" text-anchor="middle" class="gate-label">A</text>
+  <rect x="228" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="240" y="124" text-anchor="middle" class="gate-label">B</text>
+  <rect x="360" y="112" width="60" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="390" y="124" text-anchor="middle" class="gate-label">NAND_OUT</text>
+
+  
+  <rect x="80" y="148" width="400" height="9" fill="#16a34a" rx="2.5" />
+  <text x="55" y="154" text-anchor="middle" class="net-label halo" fill="#15803d">p-diff</text>
+
+  
+  <rect x="158" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="238" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="388" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+
+  
+  <rect x="108" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <line x1="114" y1="81" x2="114" y2="145" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="101" y="130" width="26" height="12" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="114" y="139" text-anchor="middle" class="net-label" fill="#1d4ed8">VDD</text>
+
+  <rect x="194" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <rect x="175" y="130" width="50" height="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8" rx="2" />
+  <text x="200" y="139" text-anchor="middle" class="net-label" fill="#64748b">nand_out</text>
+
+  <rect x="278" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <line x1="284" y1="81" x2="284" y2="145" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="271" y="130" width="26" height="12" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="284" y="139" text-anchor="middle" class="net-label" fill="#1d4ed8">VDD</text>
+
+  <rect x="334" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <line x1="340" y1="81" x2="340" y2="145" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="327" y="130" width="26" height="12" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="340" y="139" text-anchor="middle" class="net-label" fill="#1d4ed8">VDD</text>
+
+  <rect x="444" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <rect x="437" y="130" width="26" height="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8" rx="2" />
+  <text x="450" y="139" text-anchor="middle" class="net-label" fill="#64748b">Y</text>
+
+  
+  <line x1="200" y1="158" x2="200" y2="243" stroke="#2563eb" stroke-width="2.5" />
+  <line x1="200" y1="243" x2="388" y2="243" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="384" y="239" width="8" height="8" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <line x1="384" y1="239" x2="392" y2="247" stroke="#1e293b" stroke-width="1.3" />
+  <line x1="384" y1="247" x2="392" y2="239" stroke="#1e293b" stroke-width="1.3" />
+  <line x1="450" y1="158" x2="450" y2="322" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="458" y="235" width="60" height="16" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="488" y="247" text-anchor="middle" class="net-label" fill="#1d4ed8">Y (Metal 1)</text>
+
+  
+  <rect x="80" y="325" width="400" height="9" fill="#16a34a" rx="2.5" />
+  <text x="55" y="331" text-anchor="middle" class="net-label halo" fill="#15803d">n-diff</text>
+
+  
+  <rect x="108" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <line x1="114" y1="335" x2="114" y2="418" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="101" y="342" width="26" height="12" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="114" y="351" text-anchor="middle" class="net-label" fill="#1d4ed8">VSS</text>
+
+  <rect x="194" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <rect x="187" y="342" width="26" height="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8" rx="2" />
+  <text x="200" y="351" text-anchor="middle" class="net-label" fill="#64748b">mid</text>
+
+  <rect x="278" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <line x1="200" y1="243" x2="284" y2="243" stroke="#2563eb" stroke-width="2.5" />
+  <line x1="284" y1="243" x2="284" y2="322" stroke="#2563eb" stroke-width="2.5" />
+
+  <rect x="334" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <line x1="340" y1="335" x2="340" y2="418" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="327" y="342" width="26" height="12" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="340" y="351" text-anchor="middle" class="net-label" fill="#1d4ed8">VSS</text>
+
+  <rect x="444" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+
+  
+  <rect x="148" y="370" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="160" y="382" text-anchor="middle" class="gate-label">A</text>
+  <rect x="228" y="370" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="240" y="382" text-anchor="middle" class="gate-label">B</text>
+  <rect x="360" y="370" width="60" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="390" y="382" text-anchor="middle" class="gate-label">NAND_OUT</text>
+
+  
+  <rect x="25" y="418" width="550" height="7" fill="#2563eb" rx="1.5" />
+  <text x="300" y="438" text-anchor="middle" class="rail-label">VSS (Metal 1)</text>
+
+  
+  <rect x="590" y="150" width="75" height="24" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4" />
+  <text x="627" y="166" text-anchor="middle" class="port-label">A (M3)</text>
+  <rect x="590" y="185" width="75" height="24" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4" />
+  <text x="627" y="201" text-anchor="middle" class="port-label">B (M3)</text>
+  <rect x="590" y="220" width="75" height="24" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4" />
+  <text x="627" y="236" text-anchor="middle" class="port-label">Y (M3)</text>
+
+  
+  <rect x="25" y="462" width="630" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" rx="4" />
+  <rect x="35" y="475" width="16" height="4" fill="#dc2626" rx="1" />
+  <text x="56" y="480" class="legend-text">Poly</text>
+  <rect x="100" y="475" width="16" height="4" fill="#16a34a" rx="1" />
+  <text x="121" y="480" class="legend-text">Diff</text>
+  <rect x="165" y="475" width="16" height="4" fill="#2563eb" rx="1" />
+  <text x="186" y="480" class="legend-text">M1</text>
+  <line x1="225" y1="477" x2="243" y2="477" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="4,2" />
+  <text x="248" y="480" class="legend-text">M2</text>
+  <rect x="290" y="471" width="12" height="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="2" />
+  <text x="307" y="480" class="legend-text">M3 (Port)</text>
+  <rect x="390" y="472" width="10" height="10" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <text x="406" y="480" class="legend-text">Contact</text>
+
+  
+  <text x="340.0" y="514" text-anchor="middle" class="desc-text">Function: Y = A · B via 2-stage static CMOS (NAND2 core followed by Inverter buffer)</text>
+  <text x="340.0" y="530" text-anchor="middle" class="desc-text">NAND2 Stage: Parallel PMOS pull-up (W=0.36u) and series NMOS pull-down (W=0.36u) through node 'mid'</text>
+  <text x="340.0" y="546" text-anchor="middle" class="desc-text">Inverter Stage: High-drive output inverter with MP=0.90u and MN=0.54u to ensure fast edge rates</text>
+<rect x="235" y="235" width="70" height="16" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="270" y="247" text-anchor="middle" class="net-label" fill="#1d4ed8">nand_out (M1)</text>
+
+  
+  </svg>

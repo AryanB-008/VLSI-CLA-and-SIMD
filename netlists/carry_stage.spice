@@ -1,0 +1,63 @@
+CARRY_STAGE
+
+.include '../TSMC_180nm.txt'
+
+* Stage 3: 6T AOI21 Raw Carry Cell
+.subckt CARRY_STAGE_6T G P Cin Cout_B VDD VSS
+MN_G   Cout_B G   VSS VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0.243p PD=1.98u PS=1.98u
+MN_C   Cout_B Cin m1  VSS CMOSN W=0.54u L=0.18u AD=0.2916p AS=0.1944p PD=2.16u PS=1.8u
+MN_P   m1     P   VSS VSS CMOSN W=0.54u L=0.18u AD=0p AS=0.243p PD=0u PS=1.98u
+MP_G   m2     G   VDD VDD CMOSP W=0.72u L=0.18u AD=0p AS=0.324p PD=0u PS=2.34u
+MP_P   Cout_B P   m2  VDD CMOSP W=0.72u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MP_C   Cout_B Cin m2  VDD CMOSP W=0.72u L=0.18u AD=0.3888p AS=0.324p PD=2.52u PS=2.34u
+.ends CARRY_STAGE_6T
+
+* Stage 3: 8T AOI21 Carry Cell with Inverter
+.subckt CARRY_STAGE G P Cin Cout Cout_B VDD VSS
+MN_G   Cout_B G   VSS VSS CMOSN W=0.54u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MN_C   Cout_B Cin m1  VSS CMOSN W=0.54u L=0.18u AD=0.2916p AS=0.1944p PD=2.16u PS=1.8u
+MN_P   m1     P   VSS VSS CMOSN W=0.54u L=0.18u AD=0p AS=0.243p PD=0u PS=1.98u
+MP_G   m2     G   VDD VDD CMOSP W=0.72u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MP_P   Cout_B P   m2  VDD CMOSP W=0.72u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MP_C   Cout_B Cin m2  VDD CMOSP W=0.72u L=0.18u AD=0.3888p AS=0.324p PD=2.52u PS=2.34u
+MP_INV Cout Cout_B VDD VDD CMOSP W=0.90u L=0.18u AD=0.405p AS=0.486p PD=2.7u PS=2.88u
+MN_INV Cout Cout_B VSS VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0.2916p PD=1.98u PS=2.16u
+.ends CARRY_STAGE
+
+* Stage 3: AOI321 Direct Carry Cell with Dual Outputs
+.subckt CARRY_STAGE_AOI321 G1 P1 G0 P0 Cin Cout Cout_B VDD VSS
+MN_G1  Cout_B G1   VSS  VSS CMOSN W=0.90u L=0.18u AD=0.405p AS=0.486p PD=2.70u PS=2.88u
+MN_P1  m_p1   P1   VSS  VSS CMOSN W=0.90u L=0.18u AD=0.405p AS=0.324p PD=2.70u PS=2.34u
+MN_G0  Cout_B G0   m_p1 VSS CMOSN W=0.90u L=0.18u AD=0.324p AS=0p PD=2.34u PS=0u
+MN_P0  m_c0   P0   m_p1 VSS CMOSN W=0.90u L=0.18u AD=0p AS=0.324p PD=0u PS=2.34u
+MN_C0  Cout_B Cin  m_c0 VSS CMOSN W=0.90u L=0.18u AD=0.324p AS=0p PD=2.34u PS=0u
+MP_G1  m_top  G1   VDD  VDD CMOSP W=1.98u L=0.18u AD=0.891p AS=1.069p PD=4.86u PS=5.04u
+MP_P1  Cout_B P1   m_top VDD CMOSP W=1.98u L=0.18u AD=0.891p AS=0p    PD=4.86u PS=0u
+MP_G0  m_mid  G0   m_top VDD CMOSP W=1.98u L=0.18u AD=0.891p AS=0p    PD=4.86u PS=0u
+MP_P0  Cout_B P0   m_mid VDD CMOSP W=1.98u L=0.18u AD=0.891p AS=0p    PD=4.86u PS=0u
+MP_C0  Cout_B Cin  m_mid VDD CMOSP W=1.98u L=0.18u AD=0p     AS=0p    PD=0u    PS=0u
+MP_INV Cout Cout_B VDD VDD CMOSP W=1.08u L=0.18u AD=0.486p AS=0.486p PD=3u  PS=2.88u
+MN_INV Cout Cout_B VSS VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0.2916p PD=1.98u PS=2.16u
+.ends CARRY_STAGE_AOI321
+
+* Testbench
+VDD VDD 0 DC 1.8
+VSS VSS 0 DC 0
+
+VP P 0 DC 1.8
+VG G 0 DC 0
+VCin Cin 0 PULSE(0 1.8 0.5n 50p 50p 2n 4n)
+
+XCS G P Cin Cout Cout_B VDD 0 CARRY_STAGE
+
+CCout   Cout   0 5f
+CCout_B Cout_B 0 5f
+
+.tran 1p 5n
+
+.meas tran tpd_cout_rise TRIG v(Cin) VAL=0.9 RISE=1
++                        TARG v(Cout) VAL=0.9 RISE=1
+.meas tran tpd_cout_fall TRIG v(Cin) VAL=0.9 FALL=1
++                        TARG v(Cout) VAL=0.9 FALL=1
+
+.end

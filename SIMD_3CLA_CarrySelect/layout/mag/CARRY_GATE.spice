@@ -1,0 +1,20 @@
+* NGSPICE file created from CARRY_GATE.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt CARRY_GATE MODE CIN1 VDD VSS
+M1000 VSS MODE CIN1 Gnd nfet w=0.54u l=0.18u
++  ad=0.243p pd=1.98u as=0.2916p ps=2.16u
+M1001 VDD MODE CIN1 VDD pfet w=1.08u l=0.18u
++  ad=0.486p pd=3.06u as=0.5832p ps=3.24u
+C0 CIN1 MODE 0.10fF
+C1 MODE VSS 0.02fF
+C2 CIN1 VSS 0.11fF
+C3 VDD MODE 0.06fF
+C4 CIN1 VDD 0.21fF
+C5 VSS Gnd 0.19fF
+C6 CIN1 Gnd 0.25fF
+C7 MODE Gnd 0.32fF
+C8 VDD Gnd 1.28fF
+.ends
+

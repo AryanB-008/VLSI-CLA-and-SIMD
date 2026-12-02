@@ -1,0 +1,50 @@
+* NGSPICE file created from XOR2_OPT.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt XOR2_OPT A B Y VDD VSS
+M1000 a_19_11# B VSS Gnd nfet w=0.36u l=0.18u
++  ad=0.5832p pd=3.96u as=0.2268p ps=1.98u
+M1001 B A Y VDD pfet w=0.72u l=0.18u
++  ad=0.324p pd=2.34u as=0.4536p ps=2.7u
+M1002 Y A a_19_11# Gnd nfet w=0.54u l=0.18u
++  ad=0.3402p pd=2.34u as=0p ps=0u
+M1003 Y a_2_11# a_19_11# VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.3564p ps=2.7u
+M1004 VDD A a_2_11# VDD pfet w=0.72u l=0.18u
++  ad=0.3564p pd=2.7u as=0.3888p ps=2.52u
+M1005 a_19_11# B VDD VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 B a_2_11# Y Gnd nfet w=0.54u l=0.18u
++  ad=0.243p pd=1.98u as=0p ps=0u
+M1007 VSS A a_2_11# Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+C0 VSS a_2_11# 0.12fF
+C1 VSS B 0.08fF
+C2 VDD a_19_11# 0.15fF
+C3 Y A 0.11fF
+C4 VSS a_19_11# 0.09fF
+C5 a_2_11# Y 0.27fF
+C6 Y B 0.51fF
+C7 a_2_11# A 0.39fF
+C8 A B 0.62fF
+C9 VDD Y 0.11fF
+C10 a_2_11# B 0.58fF
+C11 VDD A 0.18fF
+C12 Y a_19_11# 0.25fF
+C13 A a_19_11# 0.12fF
+C14 VSS Y 0.05fF
+C15 VSS A 0.05fF
+C16 VDD a_2_11# 0.24fF
+C17 VDD B 0.24fF
+C18 a_2_11# a_19_11# 0.16fF
+C19 B a_19_11# 0.14fF
+C20 a_19_11# Gnd 0.35fF
+C21 a_2_11# Gnd 0.88fF
+C22 VSS Gnd 0.26fF
+C23 Y Gnd 0.43fF
+C24 B Gnd 0.98fF
+C25 A Gnd 0.68fF
+C26 VDD Gnd 1.91fF
+.ends
+

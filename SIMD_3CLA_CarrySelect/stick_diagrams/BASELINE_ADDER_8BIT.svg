@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 695" width="1200" height="695">
+  <defs><style>
+    text { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 10px; font-weight: 500; fill: #475569; }
+    .rail { font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+    .gate { font-size: 10px; font-weight: 700; fill: #dc2626; }
+    .net { font-size: 9px; font-weight: 600; fill: #0f172a; }
+    .port { font-size: 9.5px; font-weight: 700; fill: #7e22ce; }
+    .small { font-size: 8.5px; font-weight: 500; fill: #334155; }
+    .desc { font-size: 9px; font-weight: 500; fill: #64748b; }
+    .blk { font-size: 11px; font-weight: 700; fill: #ffffff; }
+    .blks { font-size: 8.5px; font-weight: 600; fill: #e2e8f0; }
+    .halo { paint-order: stroke fill; stroke: #ffffff; stroke-width: 3px; stroke-linejoin: round; }
+  </style></defs>
+<rect x="0" y="0" width="1200" height="695" fill="#ffffff"/>
+<text x="600.0" y="22.0" text-anchor="middle" class="title" >BASELINE_ADDER_8BIT (registered direct 8-bit CLA, reference)</text>
+<text x="600.0" y="38.0" text-anchor="middle" class="sub" >534T = 17 TSPC_DFF_IN + BASELINE_CORE_8BIT + 9 TSPC_DFF_OUT</text>
+<text x="600.0" y="52.0" text-anchor="middle" class="sub" >Same register cells and floorplan style as SIMD_ADDER_8BIT</text>
+<rect x="30.0" y="587.0" width="940.8" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="494.5" width="940.8" height="6" fill="#2563eb" opacity="0.85"/>
+<text x="26.0" y="594.0" text-anchor="end" class="small" >VDD</text>
+<text x="26.0" y="501.5" text-anchor="end" class="small" >VSS</text>
+<rect x="49.7" y="503.5" width="87.2" height="80.5" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="93.3" y="542.7" text-anchor="middle" class="net" >S3</text>
+<text x="93.3" y="553.7" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="139.0" y="503.5" width="87.2" height="80.5" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="182.6" y="542.7" text-anchor="middle" class="net" >S1</text>
+<text x="182.6" y="553.7" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="228.2" y="503.5" width="87.2" height="80.5" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="271.8" y="542.7" text-anchor="middle" class="net" >S2</text>
+<text x="271.8" y="553.7" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="317.4" y="503.5" width="87.2" height="80.5" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="361.1" y="542.7" text-anchor="middle" class="net" >S0</text>
+<text x="361.1" y="553.7" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="406.7" y="503.5" width="87.2" height="80.5" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="450.3" y="542.7" text-anchor="middle" class="net" >S7</text>
+<text x="450.3" y="553.7" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="495.9" y="503.5" width="87.2" height="80.5" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="539.5" y="542.7" text-anchor="middle" class="net" >S5</text>
+<text x="539.5" y="553.7" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="585.2" y="503.5" width="87.2" height="80.5" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="628.8" y="542.7" text-anchor="middle" class="net" >CO</text>
+<text x="628.8" y="553.7" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="674.4" y="503.5" width="87.2" height="80.5" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="718.0" y="542.7" text-anchor="middle" class="net" >S6</text>
+<text x="718.0" y="553.7" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="763.6" y="503.5" width="87.2" height="80.5" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="807.2" y="542.7" text-anchor="middle" class="net" >S4</text>
+<text x="807.2" y="553.7" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="30.0" y="503.3" width="940.8" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="232.3" width="940.8" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="235.3" width="385.6" height="271.0" fill="#0f172a" rx="3"/>
+<text x="222.8" y="366.8" text-anchor="middle" class="blk" >CLA0</text>
+<text x="222.8" y="382.8" text-anchor="middle" class="blks" style="font-size:7.5px">CLA_4BIT (Part-I 4-Bit CLA, 124T)</text>
+<rect x="426.6" y="235.3" width="385.6" height="271.0" fill="#0f172a" rx="3"/>
+<text x="619.4" y="366.8" text-anchor="middle" class="blk" >CLA1</text>
+<text x="619.4" y="382.8" text-anchor="middle" class="blks" style="font-size:7.5px">CLA_4BIT (Part-I 4-Bit CLA, 124T)</text>
+<rect x="30.0" y="235.3" width="782.2" height="271.0" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="7,4"/>
+<text x="808.2" y="247.3" text-anchor="end" class="net" fill="#b45309">XCORE : BASELINE_CORE_8BIT</text>
+<rect x="30.0" y="241.1" width="940.8" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="147.4" width="940.8" height="6" fill="#2563eb" opacity="0.85"/>
+<text x="26.0" y="248.1" text-anchor="end" class="small" >VDD</text>
+<text x="26.0" y="154.4" text-anchor="end" class="small" >VSS</text>
+<rect x="49.7" y="156.4" width="107.1" height="81.6" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="103.3" y="196.2" text-anchor="middle" class="net" >B1</text>
+<text x="103.3" y="207.2" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="158.8" y="156.4" width="107.1" height="81.6" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="212.3" y="196.2" text-anchor="middle" class="net" >A1</text>
+<text x="212.3" y="207.2" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="267.9" y="156.4" width="107.1" height="81.6" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="321.4" y="196.2" text-anchor="middle" class="net" >C</text>
+<text x="321.4" y="207.2" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="376.9" y="156.4" width="107.1" height="81.6" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="430.5" y="196.2" text-anchor="middle" class="net" >A2</text>
+<text x="430.5" y="207.2" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="486.0" y="156.4" width="107.1" height="81.6" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="539.5" y="196.2" text-anchor="middle" class="net" >B2</text>
+<text x="539.5" y="207.2" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="595.1" y="156.4" width="107.1" height="81.6" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="648.6" y="196.2" text-anchor="middle" class="net" >B4</text>
+<text x="648.6" y="207.2" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="704.1" y="156.4" width="107.1" height="81.6" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="757.7" y="196.2" text-anchor="middle" class="net" >A4</text>
+<text x="757.7" y="207.2" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="813.2" y="156.4" width="107.1" height="81.6" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="866.7" y="196.2" text-anchor="middle" class="net" >B5</text>
+<text x="866.7" y="207.2" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="30.0" y="156.2" width="940.8" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="67.0" width="940.8" height="6" fill="#2563eb" opacity="0.85"/>
+<text x="26.0" y="163.2" text-anchor="end" class="small" >VSS</text>
+<text x="26.0" y="74.0" text-anchor="end" class="small" >VDD</text>
+<rect x="49.7" y="76.0" width="107.1" height="77.2" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="103.3" y="113.6" text-anchor="middle" class="net" >A3</text>
+<text x="103.3" y="124.6" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="158.8" y="76.0" width="107.1" height="77.2" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="212.3" y="113.6" text-anchor="middle" class="net" >B3</text>
+<text x="212.3" y="124.6" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="267.9" y="76.0" width="107.1" height="77.2" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="321.4" y="113.6" text-anchor="middle" class="net" >A0</text>
+<text x="321.4" y="124.6" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="376.9" y="76.0" width="107.1" height="77.2" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="430.5" y="113.6" text-anchor="middle" class="net" >B0</text>
+<text x="430.5" y="124.6" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="486.0" y="76.0" width="107.1" height="77.2" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="539.5" y="113.6" text-anchor="middle" class="net" >A7</text>
+<text x="539.5" y="124.6" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="595.1" y="76.0" width="107.1" height="77.2" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="648.6" y="113.6" text-anchor="middle" class="net" >B7</text>
+<text x="648.6" y="124.6" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="704.1" y="76.0" width="107.1" height="77.2" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="757.7" y="113.6" text-anchor="middle" class="net" >A5</text>
+<text x="757.7" y="124.6" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="813.2" y="76.0" width="107.1" height="77.2" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="866.7" y="113.6" text-anchor="middle" class="net" >A6</text>
+<text x="866.7" y="124.6" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="922.3" y="76.0" width="107.1" height="77.2" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="975.8" y="113.6" text-anchor="middle" class="net" >B6</text>
+<text x="975.8" y="124.6" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="30.0" y="70.0" width="5.5" height="520.0" fill="#9333ea" opacity="0.6"/>
+<rect x="39.9" y="70.0" width="5.5" height="520.0" fill="#9333ea" opacity="0.6"/>
+<rect x="1000" y="70" width="175" height="21" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.3" rx="4"/>
+<text x="1088.0" y="84.0" text-anchor="middle" class="port" >a_in[7:0], b_in[7:0], cin_in, CLK</text>
+<rect x="1000" y="97" width="175" height="21" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.3" rx="4"/>
+<text x="1088.0" y="111.0" text-anchor="middle" class="port" >S_out[7:0], Cout_out</text>
+<rect x="25" y="603" width="1150" height="26" fill="#f8fafc" stroke="#cbd5e1" rx="4"/>
+<line x1="45" y1="616" x2="67" y2="616" stroke="#dc2626" stroke-width="4"/>
+<text x="73.0" y="619.0" text-anchor="start" class="small" >Poly</text>
+<line x1="165" y1="616" x2="187" y2="616" stroke="#16a34a" stroke-width="4"/>
+<text x="193.0" y="619.0" text-anchor="start" class="small" >Diff</text>
+<line x1="285" y1="616" x2="307" y2="616" stroke="#2563eb" stroke-width="4"/>
+<text x="313.0" y="619.0" text-anchor="start" class="small" >M1</text>
+<line x1="405" y1="616" x2="427" y2="616" stroke="#0284c7" stroke-width="4" stroke-dasharray="5,3"/>
+<text x="433.0" y="619.0" text-anchor="start" class="small" >M2 / M4-M5 route</text>
+<rect x="525" y="610" width="12" height="12" fill="none" stroke="#7e22ce" stroke-width="1.4" rx="2"/>
+<text x="543.0" y="619.0" text-anchor="start" class="small" >Port (metal4 pin)</text>
+<text x="600.0" y="645.0" text-anchor="middle" class="desc" >Used for the item-4 delay / power / EDP comparison.</text>
+</svg>

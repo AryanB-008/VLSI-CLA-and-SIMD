@@ -1,0 +1,99 @@
+* NGSPICE file created from CARRY_STAGE_AOI321.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt CARRY_STAGE_AOI321 G1 P1 G0 P0 Cin Cout Cout_B VDD VSS
+M1000 a_2_71# P1 Cout_B VDD pfet w=0.99u l=0.18u
++  ad=2.2275p pd=12.42u as=1.8711p ps=9.72u
+M1001 Cout_B P0 a_46_71# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=1.8711p ps=9.72u
+M1002 Cout_B Cin a_46_71# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1003 a_55_11# P0 a_28_11# Gnd nfet w=0.9u l=0.18u
++  ad=1.296p pd=4.68u as=2.43p ps=9u
+M1004 Cout_B P1 a_2_71# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 a_2_71# G0 a_46_71# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 Cout_B Cin a_55_11# Gnd nfet w=0.9u l=0.18u
++  ad=1.782p pd=7.56u as=0p ps=0u
+M1007 VDD G1 a_2_71# VDD pfet w=0.99u l=0.18u
++  ad=1.2069p pd=6.48u as=0p ps=0u
+M1008 a_46_71# G0 a_2_71# VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1009 a_28_11# P1 VSS Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=1.5876p ps=6.84u
+M1010 a_28_11# G0 Cout_B Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1011 Cout Cout_B VSS Gnd nfet w=0.54u l=0.18u
++  ad=0.243p pd=1.98u as=0p ps=0u
+M1012 a_46_71# P0 Cout_B VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1013 Cout Cout_B VDD VDD pfet w=1.08u l=0.18u
++  ad=0.486p pd=3.06u as=0p ps=0u
+M1014 VSS G1 Cout_B Gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1015 a_46_71# Cin Cout_B VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1016 a_2_71# G1 VDD VDD pfet w=0.99u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 G0 Cin 0.22fF
+C1 VDD Cout_B 0.38fF
+C2 VDD G0 0.14fF
+C3 VDD Cin 0.14fF
+C4 a_46_71# a_2_71# 0.68fF
+C5 Cout_B Cout 0.12fF
+C6 P0 a_2_71# 0.35fF
+C7 VSS G1 0.02fF
+C8 Cin Cout 0.00fF
+C9 G0 Cout 0.13fF
+C10 VDD Cout 0.21fF
+C11 VSS P1 0.02fF
+C12 a_28_11# VSS 0.16fF
+C13 a_28_11# a_46_71# 0.07fF
+C14 a_28_11# P0 0.00fF
+C15 Cout_B VSS 0.21fF
+C16 Cout_B a_46_71# 1.30fF
+C17 Cout_B P0 0.35fF
+C18 G0 VSS 0.02fF
+C19 VSS Cin 0.02fF
+C20 Cin a_46_71# 0.07fF
+C21 Cin P0 0.13fF
+C22 G1 a_2_71# 0.29fF
+C23 G0 P0 0.28fF
+C24 VDD a_46_71# 0.31fF
+C25 VDD P0 0.14fF
+C26 P1 a_2_71# 0.13fF
+C27 P1 G1 0.09fF
+C28 Cout_B a_2_71# 0.68fF
+C29 VSS Cout 0.10fF
+C30 Cin a_2_71# 0.34fF
+C31 G0 a_2_71# 0.13fF
+C32 Cout_B G1 0.24fF
+C33 VDD a_2_71# 0.73fF
+C34 a_28_11# P1 0.19fF
+C35 VDD G1 0.14fF
+C36 Cout_B P1 0.40fF
+C37 G0 P1 0.19fF
+C38 Cout_B a_28_11# 0.07fF
+C39 VDD P1 0.14fF
+C40 a_28_11# Cin 0.00fF
+C41 G0 a_28_11# 0.23fF
+C42 VSS P0 0.02fF
+C43 a_46_71# P0 0.17fF
+C44 Cout_B Cin 0.34fF
+C45 G0 Cout_B 0.79fF
+C46 a_28_11# Gnd 0.32fF
+C47 a_46_71# Gnd 0.70fF
+C48 a_2_71# Gnd 0.61fF
+C49 VSS Gnd 0.42fF
+C50 Cout Gnd -0.00fF
+C51 Cout_B Gnd 1.53fF
+C52 Cin Gnd 0.01fF
+C53 P0 Gnd 0.59fF
+C54 G0 Gnd -0.11fF
+C55 P1 Gnd 0.70fF
+C56 G1 Gnd 0.56fF
+C57 VDD Gnd 3.35fF
+.ends
+

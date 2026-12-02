@@ -1,0 +1,33 @@
+* NGSPICE file created from XOR4T_TG.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt XOR4T_TG P C C_B Y VDD VSS
+M1000 Y P C VDD pfet w=0.54u l=0.18u
++  ad=0.3402p pd=2.34u as=0.2916p ps=2.16u
+M1001 P C_B Y Gnd nfet w=0.54u l=0.18u
++  ad=0.243p pd=1.98u as=0.6804p ps=3.6u
+M1002 P C Y VDD pfet w=0.54u l=0.18u
++  ad=0.243p pd=1.98u as=0p ps=0u
+M1003 Y P C_B Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+C0 P VSS 0.08fF
+C1 Y C_B 0.35fF
+C2 C C_B 0.39fF
+C3 Y C 0.27fF
+C4 VDD Y 0.12fF
+C5 P Y 0.30fF
+C6 P C_B 0.17fF
+C7 VDD C 0.23fF
+C8 P C 0.64fF
+C9 Y VSS 0.05fF
+C10 C_B VSS 0.08fF
+C11 VDD P 0.23fF
+C12 VSS Gnd 0.25fF
+C13 C_B Gnd 0.60fF
+C14 Y Gnd 0.36fF
+C15 C Gnd 0.56fF
+C16 P Gnd 0.92fF
+C17 VDD Gnd 1.91fF
+.ends
+

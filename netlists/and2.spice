@@ -1,0 +1,31 @@
+AND2
+
+.include '../TSMC_180nm.txt'
+
+* Stage 2: Propagate and Generate Block
+.subckt AND2 A B Y VDD VSS
+MP1 NAND_OUT A VDD VDD CMOSP W=0.36u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MP2 NAND_OUT B VDD VDD CMOSP W=0.36u L=0.18u AD=0.1944p AS=0p PD=1.8u PS=0u
+MN1 NAND_OUT A MID VSS CMOSN W=0.36u L=0.18u AD=0.162p AS=0p PD=1.62u PS=0u
+MN2 MID      B VSS VSS CMOSN W=0.36u L=0.18u AD=0.1944p AS=0p PD=1.8u PS=0u
+MP3 Y NAND_OUT VDD VDD CMOSP W=0.36u L=0.18u AD=0.162p AS=0.3564p PD=1.62u PS=3.42u
+MN3 Y NAND_OUT VSS VSS CMOSN W=0.36u L=0.18u AD=0.162p AS=0.1944p PD=1.62u PS=1.8u
+.ends AND2
+
+VDD VDD 0 DC 1.8
+VSS VSS 0 DC 0
+
+VA A 0 PULSE(0 1.8 0.5n 50p 50p 2n 4n)
+VB B 0 PULSE(0 1.8 1.5n 50p 50p 2n 4n)
+
+X1 A B Y VDD VSS AND2
+CL Y 0 5f
+
+.tran 1p 8n
+
+.meas tran tpd_and_rise TRIG v(B) VAL=0.9 RISE=1
++                       TARG v(Y) VAL=0.9 RISE=1
+.meas tran tpd_and_fall TRIG v(A) VAL=0.9 FALL=1
++                       TARG v(Y) VAL=0.9 FALL=1
+
+.end

@@ -1,0 +1,21 @@
+CARRY_GATE
+
+.include '../../TSMC_180nm.txt'
+
+* SIMD carry-gating cell
+.subckt CARRY_GATE MODE CIN1 VDD VSS
+MP_G    CIN1   MODE   VDD    VDD CMOSP W=1.08u L=0.18u AD=0.486p AS=0.486p PD=3.06u PS=3.06u
+MN_G    CIN1   MODE   VSS    VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0.243p PD=1.98u PS=1.98u
+.ends CARRY_GATE
+
+* Testbench
+VDD VDD 0 DC 1.8
+VSS VSS 0 DC 0
+VMODE MODE 0 PULSE(0 1.8 0.5n 50p 50p 2n 4n)
+XG MODE CIN1 VDD 0 CARRY_GATE
+CL CIN1 0 6f
+.tran 1p 5n
+.meas tran tpd_cin1_fall TRIG v(MODE) VAL=0.9 RISE=1 TARG v(CIN1) VAL=0.9 FALL=1
+.meas tran tpd_cin1_rise TRIG v(MODE) VAL=0.9 FALL=1 TARG v(CIN1) VAL=0.9 RISE=1
+
+.end

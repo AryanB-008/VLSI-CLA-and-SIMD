@@ -1,0 +1,98 @@
+CLA_ENGINE
+
+.include '../TSMC_180nm.txt'
+
+* Stage 3: 6T AOI21 Raw Carry Cell
+.subckt CARRY_STAGE_6T G P Cin Cout_B VDD VSS
+MN_G   Cout_B G   VSS VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0.243p PD=1.98u PS=1.98u
+MN_C   Cout_B Cin m1  VSS CMOSN W=0.54u L=0.18u AD=0.2916p AS=0.1944p PD=2.16u PS=1.8u
+MN_P   m1     P   VSS VSS CMOSN W=0.54u L=0.18u AD=0p AS=0.243p PD=0u PS=1.98u
+MP_G   m2     G   VDD VDD CMOSP W=0.72u L=0.18u AD=0p AS=0.324p PD=0u PS=2.34u
+MP_P   Cout_B P   m2  VDD CMOSP W=0.72u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MP_C   Cout_B Cin m2  VDD CMOSP W=0.72u L=0.18u AD=0.3888p AS=0.324p PD=2.52u PS=2.34u
+.ends CARRY_STAGE_6T
+
+* Stage 3: 8T AOI21 Carry Cell with Inverter
+.subckt CARRY_STAGE G P Cin Cout Cout_B VDD VSS
+MN_G   Cout_B G   VSS VSS CMOSN W=0.54u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MN_C   Cout_B Cin m1  VSS CMOSN W=0.54u L=0.18u AD=0.2916p AS=0.1944p PD=2.16u PS=1.8u
+MN_P   m1     P   VSS VSS CMOSN W=0.54u L=0.18u AD=0p AS=0.243p PD=0u PS=1.98u
+MP_G   m2     G   VDD VDD CMOSP W=0.72u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MP_P   Cout_B P   m2  VDD CMOSP W=0.72u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MP_C   Cout_B Cin m2  VDD CMOSP W=0.72u L=0.18u AD=0.3888p AS=0.324p PD=2.52u PS=2.34u
+MP_INV Cout Cout_B VDD VDD CMOSP W=0.90u L=0.18u AD=0.405p AS=0.486p PD=2.7u PS=2.88u
+MN_INV Cout Cout_B VSS VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0.2916p PD=1.98u PS=2.16u
+.ends CARRY_STAGE
+
+* Stage 3: AOI321 Direct Carry Cell with Dual Outputs
+.subckt CARRY_STAGE_AOI321 G1 P1 G0 P0 Cin Cout Cout_B VDD VSS
+MN_G1  Cout_B G1   VSS  VSS CMOSN W=0.90u L=0.18u AD=0.405p AS=0.486p PD=2.70u PS=2.88u
+MN_P1  m_p1   P1   VSS  VSS CMOSN W=0.90u L=0.18u AD=0.405p AS=0.324p PD=2.70u PS=2.34u
+MN_G0  Cout_B G0   m_p1 VSS CMOSN W=0.90u L=0.18u AD=0.324p AS=0p PD=2.34u PS=0u
+MN_P0  m_c0   P0   m_p1 VSS CMOSN W=0.90u L=0.18u AD=0p AS=0.324p PD=0u PS=2.34u
+MN_C0  Cout_B Cin  m_c0 VSS CMOSN W=0.90u L=0.18u AD=0.324p AS=0p PD=2.34u PS=0u
+MP_G1  m_top  G1   VDD  VDD CMOSP W=1.98u L=0.18u AD=0.891p AS=1.069p PD=4.86u PS=5.04u
+MP_P1  Cout_B P1   m_top VDD CMOSP W=1.98u L=0.18u AD=0.891p AS=0p    PD=4.86u PS=0u
+MP_G0  m_mid  G0   m_top VDD CMOSP W=1.98u L=0.18u AD=0.891p AS=0p    PD=4.86u PS=0u
+MP_P0  Cout_B P0   m_mid VDD CMOSP W=1.98u L=0.18u AD=0.891p AS=0p    PD=4.86u PS=0u
+MP_C0  Cout_B Cin  m_mid VDD CMOSP W=1.98u L=0.18u AD=0p     AS=0p    PD=0u    PS=0u
+MP_INV Cout Cout_B VDD VDD CMOSP W=1.08u L=0.18u AD=0.486p AS=0.486p PD=3u  PS=2.88u
+MN_INV Cout Cout_B VSS VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0.2916p PD=1.98u PS=2.16u
+.ends CARRY_STAGE_AOI321
+
+* Stage 3: 4T Transmission Gate Multiplexer
+.subckt MUX21_TG D0 D1 S S_B Y VDD VSS
+MN0 D0 S_B Y VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0p PD=1.98u PS=0u
+MP0 D0 S   Y VDD CMOSP W=0.54u L=0.18u AD=0.243p AS=0p PD=1.98u PS=0u
+MN1 D1 S   Y VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0.2916p PD=1.98u PS=2.16u
+MP1 D1 S_B Y VDD CMOSP W=0.54u L=0.18u AD=0.243p AS=0.2916p PD=1.98u PS=2.16u
+.ends MUX21_TG
+
+* Stage 3: 6T Static OR2 Gate
+.subckt OR2 A B Y VDD VSS
+MN1 nor_out A VSS VSS CMOSN W=0.36u L=0.18u AD=0.162p AS=0p PD=1.62u PS=0u
+MN2 nor_out B VSS VSS CMOSN W=0.36u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MP1 m_or    A VDD VDD CMOSP W=0.36u L=0.18u AD=0p AS=0p PD=0u PS=0u
+MP2 nor_out B m_or VDD CMOSP W=0.36u L=0.18u AD=0.162p AS=0.1296p PD=1.62u PS=1.44u
+MP3 Y nor_out VDD VDD CMOSP W=0.90u L=0.18u AD=0.405p AS=0p PD=2.70u PS=0u
+MN3 Y nor_out VSS VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0p PD=1.98u PS=0u
+.ends OR2
+
+* Stage 3: Speculative Carry-Select Generator
+.subckt CLA_ENGINE G0 G1 G2 G3 P0 P1 P2 P3 Cin C1_B C2 C3_1 C2_B C4_OUT VDD VSS
+XC1 G0 P0 Cin C1_B VDD VSS CARRY_STAGE_6T
+XC2 G1 P1 G0 P0 Cin C2 C2_B VDD VSS CARRY_STAGE_AOI321
+XC4_0 G3 P3 G2   C4_0 C4_0_B VDD VSS CARRY_STAGE
+XOR_C31 G2 P2 C3_1 VDD VSS OR2
+XC4_1 G3 P3 C3_1 C4_1 C4_1_B VDD VSS CARRY_STAGE
+XMUX_C4 C4_0 C4_1 C2 C2_B C4_OUT VDD VSS MUX21_TG
+.ends CLA_ENGINE
+
+* Testbench
+VDD VDD 0 DC 1.8
+VSS VSS 0 DC 0
+
+VP0 P0 0 DC 1.8
+VP1 P1 0 DC 1.8
+VP2 P2 0 DC 1.8
+VP3 P3 0 DC 1.8
+
+VG0 G0 0 DC 0
+VG1 G1 0 DC 0
+VG2 G2 0 DC 0
+VG3 G3 0 DC 0
+
+VCin Cin 0 PULSE(0 1.8 0.5n 50p 50p 2n 4n)
+
+XCLA G0 G1 G2 G3 P0 P1 P2 P3 Cin C1_B C2 C3_1 C2_B C4 VDD 0 CLA_ENGINE
+
+CC4 C4 0 5f
+
+.tran 1p 5n
+
+.meas tran tpd_C4_rise TRIG v(Cin) VAL=0.9 RISE=1
++                       TARG v(C4) VAL=0.9 RISE=1
+.meas tran tpd_C4_fall TRIG v(Cin) VAL=0.9 FALL=1
++                       TARG v(C4) VAL=0.9 FALL=1
+
+.end

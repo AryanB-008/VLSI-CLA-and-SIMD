@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 688" width="1260" height="688">
+  <defs><style>
+    text { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 10px; font-weight: 500; fill: #475569; }
+    .rail { font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+    .gate { font-size: 10px; font-weight: 700; fill: #dc2626; }
+    .net { font-size: 9px; font-weight: 600; fill: #0f172a; }
+    .port { font-size: 9.5px; font-weight: 700; fill: #7e22ce; }
+    .small { font-size: 8.5px; font-weight: 500; fill: #334155; }
+    .desc { font-size: 9px; font-weight: 500; fill: #64748b; }
+    .blk { font-size: 11px; font-weight: 700; fill: #ffffff; }
+    .blks { font-size: 8.5px; font-weight: 600; fill: #e2e8f0; }
+    .halo { paint-order: stroke fill; stroke: #ffffff; stroke-width: 3px; stroke-linejoin: round; }
+  </style></defs>
+<rect x="0" y="0" width="1260" height="688" fill="#ffffff"/>
+<text x="630.0" y="22.0" text-anchor="middle" class="title" >SIMD_ADDER_8BIT (registered 8-bit SIMD adder)</text>
+<text x="630.0" y="38.0" text-anchor="middle" class="sub" >748T = 18 TSPC_DFF_IN + SIMD_CORE_8BIT (macro) + 10 TSPC_DFF_OUT | rows: outputs / core / 2 x inputs</text>
+<text x="630.0" y="52.0" text-anchor="middle" class="sub" >Hierarchy: SIMD_ADDER_8BIT > SIMD_CORE_8BIT > CLA_4BIT > leaf cells</text>
+<rect x="30.0" y="580.1" width="1000.0" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="500.6" width="1000.0" height="6" fill="#2563eb" opacity="0.85"/>
+<text x="26.0" y="587.1" text-anchor="end" class="small" >VSS</text>
+<text x="26.0" y="507.6" text-anchor="end" class="small" >VDD</text>
+<rect x="46.9" y="509.6" width="73.7" height="67.4" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="83.7" y="542.4" text-anchor="middle" class="net" >CL</text>
+<text x="83.7" y="553.4" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="122.6" y="509.6" width="73.7" height="67.4" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="159.4" y="542.4" text-anchor="middle" class="net" >S5</text>
+<text x="159.4" y="553.4" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="198.3" y="509.6" width="73.7" height="67.4" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="235.1" y="542.4" text-anchor="middle" class="net" >CO</text>
+<text x="235.1" y="553.4" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="274.0" y="509.6" width="73.7" height="67.4" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="310.8" y="542.4" text-anchor="middle" class="net" >S6</text>
+<text x="310.8" y="553.4" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="349.7" y="509.6" width="73.7" height="67.4" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="386.5" y="542.4" text-anchor="middle" class="net" >S7</text>
+<text x="386.5" y="553.4" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="425.4" y="509.6" width="73.7" height="67.4" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="462.2" y="542.4" text-anchor="middle" class="net" >S2</text>
+<text x="462.2" y="553.4" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="501.1" y="509.6" width="73.7" height="67.4" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="537.9" y="542.4" text-anchor="middle" class="net" >S4</text>
+<text x="537.9" y="553.4" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="576.8" y="509.6" width="73.7" height="67.4" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="613.6" y="542.4" text-anchor="middle" class="net" >S0</text>
+<text x="613.6" y="553.4" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="652.5" y="509.6" width="73.7" height="67.4" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="689.3" y="542.4" text-anchor="middle" class="net" >S1</text>
+<text x="689.3" y="553.4" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="728.2" y="509.6" width="73.7" height="67.4" fill="#f3e8ff" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="765.0" y="542.4" text-anchor="middle" class="net" >S3</text>
+<text x="765.0" y="553.4" text-anchor="middle" class="small" >DFF OUT</text>
+<rect x="30.0" y="508.1" width="1000.0" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="207.2" width="1000.0" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="46.9" y="438.6" width="31.6" height="66.5" fill="#fef9c3" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="62.7" y="474.9" text-anchor="middle" class="small" >GATE</text>
+<rect x="80.5" y="438.6" width="82.1" height="66.5" fill="#dbeafe" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="121.6" y="474.9" text-anchor="middle" class="small" >MUX5</text>
+<rect x="164.6" y="438.6" width="82.1" height="66.5" fill="#dbeafe" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="205.7" y="474.9" text-anchor="middle" class="small" >MUXC</text>
+<rect x="248.8" y="438.6" width="82.1" height="66.5" fill="#dbeafe" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="289.8" y="474.9" text-anchor="middle" class="small" >MUX6</text>
+<rect x="332.9" y="438.6" width="82.1" height="66.5" fill="#dbeafe" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="373.9" y="474.9" text-anchor="middle" class="small" >MUX7</text>
+<rect x="417.0" y="438.6" width="82.1" height="66.5" fill="#dbeafe" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="458.0" y="474.9" text-anchor="middle" class="small" >MUX4</text>
+<rect x="501.1" y="438.6" width="40.1" height="66.5" fill="#dcfce7" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="521.1" y="474.9" text-anchor="middle" class="small" >SEL</text>
+<rect x="30.0" y="210.2" width="327.1" height="229.9" fill="#0f172a" rx="3"/>
+<text x="193.6" y="321.1" text-anchor="middle" class="blk" >CLA1_0</text>
+<text x="193.6" y="337.1" text-anchor="middle" class="blks" style="font-size:7.5px">CLA_4BIT (Part-I 4-Bit CLA, 124T)</text>
+<rect x="366.4" y="210.2" width="327.1" height="229.9" fill="#0f172a" rx="3"/>
+<text x="530.0" y="321.1" text-anchor="middle" class="blk" >CLA1_1</text>
+<text x="530.0" y="337.1" text-anchor="middle" class="blks" style="font-size:7.5px">CLA_4BIT (Part-I 4-Bit CLA, 124T)</text>
+<rect x="702.9" y="210.2" width="327.1" height="229.9" fill="#0f172a" rx="3"/>
+<text x="866.5" y="321.1" text-anchor="middle" class="blk" >CLA0</text>
+<text x="866.5" y="337.1" text-anchor="middle" class="blks" style="font-size:7.5px">CLA_4BIT (Part-I 4-Bit CLA, 124T)</text>
+<rect x="30.0" y="210.2" width="1000.0" height="300.9" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="7,4"/>
+<text x="1026.0" y="222.2" text-anchor="end" class="net" fill="#b45309">XCORE : SIMD_CORE_8BIT</text>
+<rect x="30.0" y="214.7" width="1000.0" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="135.2" width="1000.0" height="6" fill="#2563eb" opacity="0.85"/>
+<text x="26.0" y="221.7" text-anchor="end" class="small" >VDD</text>
+<text x="26.0" y="142.2" text-anchor="end" class="small" >VSS</text>
+<rect x="46.9" y="144.2" width="90.5" height="67.4" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="92.1" y="176.9" text-anchor="middle" class="net" >B7</text>
+<text x="92.1" y="187.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="139.4" y="144.2" width="90.5" height="67.4" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="184.7" y="176.9" text-anchor="middle" class="net" >A5</text>
+<text x="184.7" y="187.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="231.9" y="144.2" width="90.5" height="67.4" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="277.2" y="176.9" text-anchor="middle" class="net" >A4</text>
+<text x="277.2" y="187.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="324.5" y="144.2" width="90.5" height="67.4" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="369.7" y="176.9" text-anchor="middle" class="net" >A6</text>
+<text x="369.7" y="187.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="417.0" y="144.2" width="90.5" height="67.4" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="462.2" y="176.9" text-anchor="middle" class="net" >B3</text>
+<text x="462.2" y="187.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="509.5" y="144.2" width="90.5" height="67.4" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="554.8" y="176.9" text-anchor="middle" class="net" >B0</text>
+<text x="554.8" y="187.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="602.0" y="144.2" width="90.5" height="67.4" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="647.3" y="176.9" text-anchor="middle" class="net" >A1</text>
+<text x="647.3" y="187.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="694.6" y="144.2" width="90.5" height="67.4" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="739.8" y="176.9" text-anchor="middle" class="net" >B2</text>
+<text x="739.8" y="187.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="787.1" y="144.2" width="90.5" height="67.4" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="832.3" y="176.9" text-anchor="middle" class="net" >C</text>
+<text x="832.3" y="187.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="879.6" y="144.2" width="90.5" height="67.4" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="924.9" y="176.9" text-anchor="middle" class="net" >A2</text>
+<text x="924.9" y="187.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="30.0" y="142.7" width="1000.0" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="67.0" width="1000.0" height="6" fill="#2563eb" opacity="0.85"/>
+<text x="26.0" y="149.7" text-anchor="end" class="small" >VSS</text>
+<text x="26.0" y="74.0" text-anchor="end" class="small" >VDD</text>
+<rect x="46.9" y="76.0" width="90.5" height="63.7" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="92.1" y="106.9" text-anchor="middle" class="net" >M</text>
+<text x="92.1" y="117.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="139.4" y="76.0" width="90.5" height="63.7" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="184.7" y="106.9" text-anchor="middle" class="net" >A7</text>
+<text x="184.7" y="117.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="231.9" y="76.0" width="90.5" height="63.7" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="277.2" y="106.9" text-anchor="middle" class="net" >B5</text>
+<text x="277.2" y="117.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="324.5" y="76.0" width="90.5" height="63.7" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="369.7" y="106.9" text-anchor="middle" class="net" >B4</text>
+<text x="369.7" y="117.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="417.0" y="76.0" width="90.5" height="63.7" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="462.2" y="106.9" text-anchor="middle" class="net" >B6</text>
+<text x="462.2" y="117.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="509.5" y="76.0" width="90.5" height="63.7" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="554.8" y="106.9" text-anchor="middle" class="net" >A3</text>
+<text x="554.8" y="117.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="602.0" y="76.0" width="90.5" height="63.7" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="647.3" y="106.9" text-anchor="middle" class="net" >A0</text>
+<text x="647.3" y="117.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="694.6" y="76.0" width="90.5" height="63.7" fill="#fee2e2" stroke="#64748b" stroke-width="0.8" rx="3"/>
+<text x="739.8" y="106.9" text-anchor="middle" class="net" >B1</text>
+<text x="739.8" y="117.9" text-anchor="middle" class="small" >DFF IN</text>
+<rect x="30.0" y="70.0" width="4.7" height="513.1" fill="#9333ea" opacity="0.6"/>
+<rect x="38.4" y="70.0" width="4.7" height="513.1" fill="#9333ea" opacity="0.6"/>
+<rect x="1060" y="70" width="175" height="21" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.3" rx="4"/>
+<text x="1148.0" y="84.0" text-anchor="middle" class="port" >a_in[7:0], b_in[7:0]</text>
+<rect x="1060" y="97" width="175" height="21" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.3" rx="4"/>
+<text x="1148.0" y="111.0" text-anchor="middle" class="port" >cin_in, mode_in, CLK</text>
+<rect x="1060" y="124" width="175" height="21" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.3" rx="4"/>
+<text x="1148.0" y="138.0" text-anchor="middle" class="port" >S_out[7:0]</text>
+<rect x="1060" y="151" width="175" height="21" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.3" rx="4"/>
+<text x="1148.0" y="165.0" text-anchor="middle" class="port" >Cout_lo_out, Cout_out</text>
+<rect x="25" y="596" width="1210" height="26" fill="#f8fafc" stroke="#cbd5e1" rx="4"/>
+<line x1="45" y1="609" x2="67" y2="609" stroke="#dc2626" stroke-width="4"/>
+<text x="73.0" y="612.0" text-anchor="start" class="small" >Poly</text>
+<line x1="165" y1="609" x2="187" y2="609" stroke="#16a34a" stroke-width="4"/>
+<text x="193.0" y="612.0" text-anchor="start" class="small" >Diff</text>
+<line x1="285" y1="609" x2="307" y2="609" stroke="#2563eb" stroke-width="4"/>
+<text x="313.0" y="612.0" text-anchor="start" class="small" >M1</text>
+<line x1="405" y1="609" x2="427" y2="609" stroke="#0284c7" stroke-width="4" stroke-dasharray="5,3"/>
+<text x="433.0" y="612.0" text-anchor="start" class="small" >M2 / M4-M5 route</text>
+<rect x="525" y="603" width="12" height="12" fill="none" stroke="#7e22ce" stroke-width="1.4" rx="2"/>
+<text x="543.0" y="612.0" text-anchor="start" class="small" >Port (metal4 pin)</text>
+<text x="630.0" y="638.0" text-anchor="middle" class="desc" >Output registers sit under the select row (short S4..S7 / Cout wires), input registers above the core.</text>
+<text x="630.0" y="651.0" text-anchor="middle" class="desc" >Single clock CLK (TSPC), inputs sampled at edge k, results captured at edge k + 1.</text>
+</svg>

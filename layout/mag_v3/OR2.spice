@@ -1,0 +1,39 @@
+* NGSPICE file created from OR2.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt OR2 A B Y VDD VSS
+M1000 VDD A a_19_60# VDD pfet w=0.36u l=0.18u
++  ad=0.4212p pd=3.06u as=0.2268p ps=1.98u
+M1001 a_7_29# B VSS Gnd nfet w=0.36u l=0.18u
++  ad=0.2268p pd=1.98u as=0.4536p ps=3.96u
+M1002 a_19_60# B a_7_29# VDD pfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1003 VSS A a_7_29# Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 Y a_7_29# VDD VDD pfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0p ps=0u
+M1005 VSS a_7_29# Y Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+C0 B VSS 0.02fF
+C1 A B 0.21fF
+C2 VDD Y 0.15fF
+C3 Y VSS 0.09fF
+C4 A Y 0.05fF
+C5 VDD A 0.11fF
+C6 A VSS 0.02fF
+C7 B a_7_29# 0.41fF
+C8 Y a_7_29# 0.36fF
+C9 VDD a_7_29# 0.21fF
+C10 VSS a_7_29# 0.15fF
+C11 A a_7_29# 0.30fF
+C12 B Y 0.04fF
+C13 VDD B 0.11fF
+C14 a_7_29# Gnd 0.71fF
+C15 VSS Gnd 0.23fF
+C16 Y Gnd 0.44fF
+C17 A Gnd 0.32fF
+C18 B Gnd 0.39fF
+C19 VDD Gnd 1.60fF
+.ends
+

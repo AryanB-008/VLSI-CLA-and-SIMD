@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 580" width="820" height="580">
+  <defs>
+    <style>
+      text { font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 10px; font-weight: 500; fill: #475569; }
+      .rail-label { font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+      .gate-label { font-size: 10px; font-weight: 700; fill: #dc2626; }
+      .net-label { font-size: 9px; font-weight: 600; fill: #0f172a; }
+      .port-label { font-size: 9.5px; font-weight: 700; fill: #7e22ce; }
+      .stage-label { font-size: 9px; font-weight: 700; }
+      .legend-text { font-size: 9px; font-weight: 500; fill: #334155; }
+      .desc-text { font-size: 9px; font-weight: 500; fill: #64748b; }
+      .halo { paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.5px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="820" height="580" fill="#ffffff"/>
+
+  <!-- Title & Subtitles -->
+  <text x="410.0" y="22" text-anchor="middle" class="title">PG_JOINT_11T (Joint Propagate &amp; Generate Cell)</text>
+  <text x="410.0" y="38" text-anchor="middle" class="sub">11T — Shared Inverters + TG XOR (P) + Pass-Gate AND with Pull-down (G) | L=0.18u</text>
+  <text x="410.0" y="52" text-anchor="middle" class="sub">Sizing: INV=0.54u, TG=0.72u, G_AND=0.90u, PULL=0.72u — Single continuous diffusion row</text>
+
+  <!-- VDD Rail -->
+  <rect x="25" y="74" width="675" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="360" y="69" text-anchor="middle" class="rail-label">VDD (Metal 1)</text>
+
+  <!-- N-Well -->
+  <rect x="25" y="81" width="675" height="135" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2" stroke-dasharray="4,3" opacity="0.45" rx="3"/>
+  <rect x="635" y="88" width="55" height="16" fill="#fef08a" rx="3" opacity="0.8"/>
+  <text x="662" y="100" text-anchor="middle" class="net-label" fill="#854d0e">n-well</text>
+
+  <!-- Stage Divisions -->
+  <rect x="65" y="88" width="65" height="16" fill="#fee2e2" stroke="#fca5a5" stroke-width="0.8" rx="3"/>
+  <text x="97" y="100" text-anchor="middle" class="stage-label" fill="#991b1b">INV_A</text>
+  <rect x="145" y="88" width="65" height="16" fill="#fee2e2" stroke="#fca5a5" stroke-width="0.8" rx="3"/>
+  <text x="177" y="100" text-anchor="middle" class="stage-label" fill="#991b1b">INV_B</text>
+  <rect x="235" y="88" width="165" height="16" fill="#f0fdf4" stroke="#86efac" stroke-width="0.8" rx="3"/>
+  <text x="317" y="100" text-anchor="middle" class="stage-label" fill="#166534">Propagate XOR TG (P)</text>
+  <rect x="425" y="88" width="180" height="16" fill="#eff6ff" stroke="#bfdbfe" stroke-width="0.8" rx="3"/>
+  <text x="515" y="100" text-anchor="middle" class="stage-label" fill="#1e40af">Generate AND Logic (G)</text>
+
+  <!-- Poly Gate Labels (Top) -->
+  <rect x="85" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="97" y="124" text-anchor="middle" class="gate-label">A</text>
+  <rect x="165" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="177" y="124" text-anchor="middle" class="gate-label">B</text>
+  <rect x="252" y="112" width="34" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="269" y="124" text-anchor="middle" class="gate-label">B_BAR</text>
+  <rect x="345" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="357" y="124" text-anchor="middle" class="gate-label">B</text>
+  <rect x="442" y="112" width="34" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="459" y="124" text-anchor="middle" class="gate-label">A_BAR</text>
+  <rect x="541" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="553" y="124" text-anchor="middle" class="gate-label">B</text>
+
+  <!-- PMOS Diffusion -->
+  <rect x="50" y="148" width="540" height="9" fill="#16a34a" rx="2.5"/>
+  <text x="30" y="154" text-anchor="middle" class="net-label halo" fill="#15803d">p-diff</text>
+
+  <!-- Poly Gates -->
+  <rect x="95" y="128" width="4" height="235" fill="#dc2626" rx="1"/>
+  <rect x="175" y="128" width="4" height="235" fill="#dc2626" rx="1"/>
+  <rect x="267" y="128" width="4" height="235" fill="#dc2626" rx="1"/>
+  <rect x="355" y="128" width="4" height="235" fill="#dc2626" rx="1"/>
+  <rect x="457" y="128" width="4" height="235" fill="#dc2626" rx="1"/>
+  <rect x="551" y="128" width="4" height="235" fill="#dc2626" rx="1"/>
+
+  <!-- PMOS Contacts -->
+  <rect x="62" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="48" y="130" width="42" height="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8" rx="2"/>
+  <text x="69" y="139" text-anchor="middle" class="net-label" fill="#64748b">A_BAR</text>
+
+  <rect x="131" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="137" y1="81" x2="137" y2="145" stroke="#2563eb" stroke-width="2.5"/>
+  <rect x="124" y="130" width="26" height="12" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2"/>
+  <text x="137" y="139" text-anchor="middle" class="net-label" fill="#1d4ed8">VDD</text>
+
+  <rect x="217" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="203" y="130" width="42" height="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8" rx="2"/>
+  <text x="224" y="139" text-anchor="middle" class="net-label" fill="#64748b">B_BAR</text>
+
+  <rect x="307" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="301" y="130" width="26" height="12" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2"/>
+  <text x="314" y="139" text-anchor="middle" class="net-label" fill="#1d4ed8">P</text>
+
+  <rect x="403" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="396" y="130" width="26" height="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8" rx="2"/>
+  <text x="409" y="139" text-anchor="middle" class="net-label" fill="#64748b">B</text>
+
+  <rect x="505" y="145" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="499" y="130" width="26" height="12" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2"/>
+  <text x="512" y="139" text-anchor="middle" class="net-label" fill="#1d4ed8">G</text>
+
+  <!-- Channel Routing: P and G output lines -->
+  <line x1="314" y1="158" x2="314" y2="322" stroke="#2563eb" stroke-width="3"/>
+  <rect x="325" y="235" width="60" height="16" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2"/>
+  <text x="355" y="247" text-anchor="middle" class="net-label" fill="#1d4ed8">P (Metal 1)</text>
+
+  <line x1="512" y1="158" x2="512" y2="322" stroke="#2563eb" stroke-width="3"/>
+  <rect x="522" y="235" width="60" height="16" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2"/>
+  <text x="552" y="247" text-anchor="middle" class="net-label" fill="#1d4ed8">G (Metal 1)</text>
+
+  <!-- Route A_BAR in M2 to Gate -->
+  <line x1="69" y1="158" x2="69" y2="195" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,2"/>
+  <line x1="69" y1="195" x2="457" y2="195" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,2"/>
+  <rect x="140" y="187" width="70" height="15" fill="#ffffff" stroke="#38bdf8" stroke-width="0.8" rx="2"/>
+  <text x="175" y="198" text-anchor="middle" class="net-label" fill="#0369a1">A_BAR (M2)</text>
+
+  <!-- NMOS Diffusion -->
+  <rect x="50" y="325" width="540" height="9" fill="#16a34a" rx="2.5"/>
+  <text x="30" y="331" text-anchor="middle" class="net-label halo" fill="#15803d">n-diff</text>
+
+  <!-- NMOS Contacts -->
+  <rect x="62" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="131" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="137" y1="335" x2="137" y2="418" stroke="#2563eb" stroke-width="2.5"/>
+  <rect x="124" y="342" width="26" height="12" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2"/>
+  <text x="137" y="351" text-anchor="middle" class="net-label" fill="#1d4ed8">VSS</text>
+
+  <rect x="217" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="307" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+
+  <rect x="403" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="409" y1="158" x2="409" y2="322" stroke="#2563eb" stroke-width="2.5"/>
+
+  <rect x="505" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+
+  <rect x="575" y="322" width="13" height="13" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="581" y1="335" x2="581" y2="418" stroke="#2563eb" stroke-width="2.5"/>
+  <rect x="568" y="342" width="26" height="12" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2"/>
+  <text x="581" y="351" text-anchor="middle" class="net-label" fill="#1d4ed8">VSS</text>
+
+  <!-- Poly Gate Labels (Bottom) -->
+  <rect x="85" y="370" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="97" y="382" text-anchor="middle" class="gate-label">A</text>
+  <rect x="165" y="370" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="177" y="382" text-anchor="middle" class="gate-label">B</text>
+  <rect x="257" y="370" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="269" y="382" text-anchor="middle" class="gate-label">B</text>
+  <rect x="340" y="370" width="34" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="357" y="382" text-anchor="middle" class="gate-label">B_BAR</text>
+  <rect x="442" y="370" width="34" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="459" y="382" text-anchor="middle" class="gate-label">A_BAR</text>
+  <rect x="541" y="370" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2"/>
+  <text x="553" y="382" text-anchor="middle" class="gate-label">B</text>
+
+  <!-- VSS Rail -->
+  <rect x="25" y="418" width="675" height="7" fill="#2563eb" rx="1.5"/>
+  <text x="360" y="438" text-anchor="middle" class="rail-label">VSS (Metal 1)</text>
+
+  <!-- Ports on Right Side (M3 Badges) -->
+  <rect x="725" y="130" width="75" height="22" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="762" y="145" text-anchor="middle" class="port-label">A (M3)</text>
+  <rect x="725" y="160" width="75" height="22" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="762" y="175" text-anchor="middle" class="port-label">B (M3)</text>
+  <rect x="725" y="190" width="75" height="22" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="762" y="205" text-anchor="middle" class="port-label">P (M3)</text>
+  <rect x="725" y="220" width="75" height="22" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4"/>
+  <text x="762" y="235" text-anchor="middle" class="port-label">G (M3)</text>
+
+  <!-- Legend -->
+  <rect x="25" y="462" width="770" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <rect x="35" y="475" width="16" height="4" fill="#dc2626" rx="1"/>
+  <text x="56" y="480" class="legend-text">Poly</text>
+  <rect x="100" y="475" width="16" height="4" fill="#16a34a" rx="1"/>
+  <text x="121" y="480" class="legend-text">Diff</text>
+  <rect x="165" y="475" width="16" height="4" fill="#2563eb" rx="1"/>
+  <text x="186" y="480" class="legend-text">M1</text>
+  <line x1="225" y1="477" x2="243" y2="477" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="4,2"/>
+  <text x="248" y="480" class="legend-text">M2</text>
+  <rect x="290" y="471" width="12" height="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="2"/>
+  <text x="307" y="480" class="legend-text">M3 (Port)</text>
+  <rect x="390" y="472" width="10" height="10" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="406" y="480" class="legend-text">Contact</text>
+
+  <!-- Technical Description Notes -->
+  <text x="410.0" y="514" text-anchor="middle" class="desc-text">PG_JOINT_11T: Combined Propagate (P = A ⊕ B) and Generate (G = A · B) standard cell</text>
+  <text x="410.0" y="530" text-anchor="middle" class="desc-text">Propagate uses TG XOR with shared inverters (INV_A, INV_B); Generate uses pass-gate AND + pull-down</text>
+  <text x="410.0" y="546" text-anchor="middle" class="desc-text">Layout implementation features a single continuous PMOS and NMOS diffusion row across all 4 functions</text>
+</svg>

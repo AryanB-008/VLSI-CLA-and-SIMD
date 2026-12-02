@@ -1,0 +1,39 @@
+Boolean Board 8-bit SIMD Adder — Switch, Button & LED States (Files 1.jpg to 72.jpg)
+======================================================================================
+Orientation : UP = ON (1), DOWN = OFF (0)
+Bit order   : SW15..SW0 (left-to-right on board) and LD15..LD0 (LD15..LD10 always OFF/0)
+File layout : 72 sequential files in chronological capture order:
+              - 41 Boolean board photos (B01..B41), perspective-leveled to 2720x1850
+              - 31 interleaved DSO oscilloscope phone photos (unwarped 4080x3060)
+DSO PNGs    : Photos/dso_simd/1.png .. 72.png (renamed from scope_48.png .. scope_88.png)
+              correspond 1-to-1 with board photos B01..B41 in Photos/board_simd/
+              - B01..B32 (1.png..63.png): trace LD[1:0] (s1[1:0])
+              - B33..B41 (64.png..72.png): trace {c_out2, c_out1} (carry outputs)
+
+B#  | File                 | DSO_Phone        | DSO_PNG        | SW15..SW0 (B2 B1 A2 A1) | BTN       | LD9..LD0   | A (A2,A1) | B (B2,B1) | Mode      | Match            | ON Switches
+----+----------------------+------------------+----------------+-------------------------+-----------+------------+-----------+-----------+-----------+------------------+---------------------------------------------
+B23 | boolean_board_45.jpg | dso_phone_45.jpg | dso_usb_45.png | 1010 1010 0101 0101     | None      | 0011111111 | ( 5, 5)   | (10,10)   | 8-bit     | YES              | SW15,SW13,SW11,SW9,SW6,SW4,SW2,SW0
+B27 | boolean_board_52.jpg | dso_phone_52.jpg | dso_usb_52.png | 0000 0000 0000 0000     | BTN0      | 0000000001 | ( 0, 0)   | ( 0, 0)   | 8-bit     | YES              | None
+B37 | boolean_board_68.jpg | -                | dso_usb_68.png | 1101 0111 1110 0111     | None      | 1101101110 | (14, 7)   | (13, 7)   | 8-bit     | YES              | SW15,SW14,SW12,SW10,SW9,SW8,SW7,SW6,SW5,SW2,SW1,SW0
+B38 | boolean_board_69.jpg | -                | dso_usb_69.png | 0000 0000 0000 0000     | BTN0      | 0000000001 | ( 0, 0)   | ( 0, 0)   | 8-bit     | YES              | None
+B39 | boolean_board_70.jpg | -                | dso_usb_70.png | 1000 0000 1000 0000     | BTN0      | 1000000001 | ( 8, 0)   | ( 8, 0)   | 8-bit     | YES              | SW15,SW7
+
+Folder Subset Summary: 5 rows in 8bit_3 (from 41/41 verified set).
+
+Switch-to-Signal & LED Mapping (Dec 1 Flashed Bitstreams)
+--------------------------------------------------------
+Inputs (Slide Switches, UP=1, DOWN=0 — consistent across all 41 board photos):
+  SW[3:0]   (V2,U2,U1,T2) -> a1_[3:0]   (Lower 4-bit Operand A1)
+  SW[7:4]   (T1,R2,R1,P2) -> a2_[3:0]   (Upper 4-bit Operand A2)  => A[7:0] = SW[7:0]
+  SW[11:8]  (P1,N2,N1,M2) -> b1_[3:0]   (Lower 4-bit Operand B1)
+  SW[15:12] (M1,L1,K2,K1) -> b2_[3:0]   (Upper 4-bit Operand B2)  => B[7:0] = SW[15:8]
+
+Control Inputs (Pushbuttons, Press=1):
+  BTN0 (J2) -> c_in_     (Carry-In, active in B02..B06, B13, B27..B32, B38..B41)
+  BTN1 (J5) -> simd_mode (1 = Dual 4-bit independent lanes in B01..B13; 0 = 8-bit carry-linked)
+
+Outputs (Discrete LEDs LD9..LD0; LD15..LD10 unused/always OFF):
+  - Session A (B01..B32, #1..#63, 15:05:37 - 15:14:48):
+      LD[3:0] = s1[3:0], LD[7:4] = s2[3:0], LD[8] = c_out1, LD[9] = c_out2
+  - Session B (B33..B41, #64..#72, 15:17:20 - 15:18:56, after 2m32s break for carry capture):
+      LD[3:0] = s1[3:0], LD[4] = c_out1, LD[8:5] = s2[3:0], LD[9] = c_out2

@@ -1,0 +1,86 @@
+* NGSPICE file created from SEL_MUX.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt SEL_MUX D0 D1 S S_B Y VDD VSS
+M1000 VDD D0 a_2_11# VDD pfet w=0.54u l=0.18u
++  ad=1.1421p pd=7.56u as=0.2916p ps=2.16u
+M1001 Y S_B a_37_66# VDD pfet w=0.54u l=0.18u
++  ad=0.3402p pd=2.34u as=0.6561p ps=4.68u
+M1002 a_19_11# a_2_11# VSS Gnd nfet w=0.63u l=0.18u
++  ad=1.2474p pd=5.76u as=0.648p ps=5.04u
+M1003 VDD a_2_11# a_19_11# VDD pfet w=0.63u l=0.18u
++  ad=0p pd=0u as=0.6399p ps=4.5u
+M1004 a_37_66# S Y Gnd nfet w=0.54u l=0.18u
++  ad=0.3726p pd=2.52u as=0.3402p ps=2.34u
+M1005 a_34_29# D1 VSS Gnd nfet w=0.36u l=0.18u
++  ad=0.162p pd=1.62u as=0p ps=0u
+M1006 a_19_11# S Y VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 a_37_66# a_34_29# VDD VDD pfet w=0.63u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1008 a_19_11# a_2_11# VDD VDD pfet w=0.63u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1009 VDD D1 a_34_29# VDD pfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.2916p ps=2.16u
+M1010 Y S_B a_19_11# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1011 VSS D0 a_2_11# Gnd nfet w=0.36u l=0.18u
++  ad=0p pd=0u as=0.1944p ps=1.8u
+M1012 a_37_66# a_34_29# VDD VDD pfet w=0.63u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1013 VSS a_34_29# a_37_66# Gnd nfet w=0.63u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 VSS D0 0.02fF
+C1 a_19_11# S_B 0.21fF
+C2 Y a_37_66# 0.53fF
+C3 a_34_29# a_37_66# 0.51fF
+C4 a_2_11# S_B 0.01fF
+C5 VDD a_19_11# 0.36fF
+C6 a_19_11# D0 0.01fF
+C7 VDD a_2_11# 0.37fF
+C8 VSS a_37_66# 0.09fF
+C9 a_37_66# S 0.03fF
+C10 a_34_29# Y 0.11fF
+C11 D0 a_2_11# 0.40fF
+C12 VDD D1 0.10fF
+C13 VDD S_B 0.10fF
+C14 VSS Y 0.05fF
+C15 a_34_29# VSS 0.12fF
+C16 a_19_11# a_37_66# 0.10fF
+C17 Y S 0.01fF
+C18 a_34_29# S 0.22fF
+C19 VDD D0 0.10fF
+C20 D1 a_37_66# 0.03fF
+C21 VSS S 0.02fF
+C22 a_19_11# Y 0.38fF
+C23 a_34_29# a_19_11# 0.26fF
+C24 a_34_29# a_2_11# 0.17fF
+C25 a_37_66# S_B 0.14fF
+C26 a_34_29# D1 0.43fF
+C27 a_19_11# VSS 0.09fF
+C28 a_19_11# S 0.15fF
+C29 VDD a_37_66# 0.35fF
+C30 VSS a_2_11# 0.12fF
+C31 Y S_B 0.05fF
+C32 a_34_29# S_B 0.37fF
+C33 VSS D1 0.02fF
+C34 VDD Y 0.12fF
+C35 VDD a_34_29# 0.37fF
+C36 a_19_11# a_2_11# 0.17fF
+C37 VSS S_B 0.02fF
+C38 S_B S 0.23fF
+C39 VDD S 0.10fF
+C40 a_37_66# Gnd 0.73fF
+C41 a_19_11# Gnd 0.62fF
+C42 a_34_29# Gnd 1.10fF
+C43 a_2_11# Gnd 0.95fF
+C44 VSS Gnd 0.42fF
+C45 Y Gnd 0.38fF
+C46 D1 Gnd 0.37fF
+C47 S Gnd 0.39fF
+C48 S_B Gnd 0.42fF
+C49 D0 Gnd 0.37fF
+C50 VDD Gnd 3.18fF
+.ends
+

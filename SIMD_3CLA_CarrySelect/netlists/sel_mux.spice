@@ -1,0 +1,35 @@
+SEL_MUX
+
+.include '../../TSMC_180nm.txt'
+
+* SIMD carry-select multiplexer
+.subckt SEL_MUX D0 D1 S S_B Y VDD VSS
+MPI0    D0_B   D0     VDD    VDD CMOSP W=0.54u L=0.18u AD=0.243p AS=0.243p PD=1.98u PS=1.98u
+MNI0    D0_B   D0     VSS    VSS CMOSN W=0.36u L=0.18u AD=0.162p AS=0.162p PD=1.62u PS=1.62u
+MPI1    D1_B   D1     VDD    VDD CMOSP W=0.54u L=0.18u AD=0.243p AS=0.243p PD=1.98u PS=1.98u
+MNI1    D1_B   D1     VSS    VSS CMOSN W=0.36u L=0.18u AD=0.162p AS=0.162p PD=1.62u PS=1.62u
+MPR0    D0_R   D0_B   VDD    VDD CMOSP W=1.26u L=0.18u AD=0.567p AS=0.567p PD=3.42u PS=3.42u
+MNR0    D0_R   D0_B   VSS    VSS CMOSN W=0.63u L=0.18u AD=0.2835p AS=0.2835p PD=2.16u PS=2.16u
+MPR1    D1_R   D1_B   VDD    VDD CMOSP W=1.26u L=0.18u AD=0.567p AS=0.567p PD=3.42u PS=3.42u
+MNR1    D1_R   D1_B   VSS    VSS CMOSN W=0.63u L=0.18u AD=0.2835p AS=0.2835p PD=2.16u PS=2.16u
+MN0     D0_R   S_B    Y      VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0.2916p PD=1.98u PS=2.16u
+MP0     D0_R   S      Y      VDD CMOSP W=0.54u L=0.18u AD=0.243p AS=0.2916p PD=1.98u PS=2.16u
+MN1     D1_R   S      Y      VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0p PD=1.98u PS=0u
+MP1     D1_R   S_B    Y      VDD CMOSP W=0.54u L=0.18u AD=0.243p AS=0p PD=1.98u PS=0u
+.ends SEL_MUX
+
+* Testbench
+VDD VDD 0 DC 1.8
+VSS VSS 0 DC 0
+VD0 D0 0 DC 1.8
+VD1 D1 0 DC 0
+VS  S   0 PULSE(0 1.8 0.5n 50p 50p 2n 4n)
+VSB S_B 0 PULSE(1.8 0 0.5n 50p 50p 2n 4n)
+XM D0 D1 S S_B Y VDD 0 SEL_MUX
+MP_L0 L0 Y VDD VDD CMOSP W=1.80u L=0.18u AD=0.486p AS=0.648p PD=3.96u PS=5.58u
+MN_L0 L0 Y 0   0   CMOSN W=0.90u L=0.18u AD=0.243p AS=0.405p PD=1.98u PS=3.6u
+.tran 1p 5n
+.meas tran tpd_y_fall TRIG v(S) VAL=0.9 RISE=1 TARG v(Y) VAL=0.9 FALL=1
+.meas tran tpd_y_rise TRIG v(S) VAL=0.9 FALL=1 TARG v(Y) VAL=0.9 RISE=1
+
+.end

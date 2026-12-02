@@ -1,0 +1,28 @@
+SEL_DRV
+
+.include '../../TSMC_180nm.txt'
+
+* SIMD select driver
+.subckt SEL_DRV C4 SEL SEL_B VDD VSS
+MP_B    SEL_B  C4     VDD    VDD CMOSP W=0.90u L=0.18u AD=0.405p AS=0.405p PD=2.7u PS=2.7u
+MN_B    SEL_B  C4     VSS    VSS CMOSN W=0.54u L=0.18u AD=0.243p AS=0.243p PD=1.98u PS=1.98u
+MP_X    XB     C4     VDD    VDD CMOSP W=0.54u L=0.18u AD=0.243p AS=0.243p PD=1.98u PS=1.98u
+MN_X    XB     C4     VSS    VSS CMOSN W=0.36u L=0.18u AD=0.162p AS=0.162p PD=1.62u PS=1.62u
+MP_S    SEL    XB     VDD    VDD CMOSP W=1.80u L=0.18u AD=0.81p AS=0.81p PD=4.5u PS=4.5u
+MN_S    SEL    XB     VSS    VSS CMOSN W=0.90u L=0.18u AD=0.405p AS=0.405p PD=2.7u PS=2.7u
+.ends SEL_DRV
+
+* Testbench
+VDD VDD 0 DC 1.8
+VSS VSS 0 DC 0
+VC4 C4 0 PULSE(0 1.8 0.5n 50p 50p 2n 4n)
+XD C4 SEL SEL_B VDD 0 SEL_DRV
+CS  SEL   0 12f
+CSB SEL_B 0 12f
+.tran 1p 5n
+.meas tran tpd_sel_rise  TRIG v(C4) VAL=0.9 RISE=1 TARG v(SEL)   VAL=0.9 RISE=1
+.meas tran tpd_sel_fall  TRIG v(C4) VAL=0.9 FALL=1 TARG v(SEL)   VAL=0.9 FALL=1
+.meas tran tpd_selb_fall TRIG v(C4) VAL=0.9 RISE=1 TARG v(SEL_B) VAL=0.9 FALL=1
+.meas tran tpd_selb_rise TRIG v(C4) VAL=0.9 FALL=1 TARG v(SEL_B) VAL=0.9 RISE=1
+
+.end

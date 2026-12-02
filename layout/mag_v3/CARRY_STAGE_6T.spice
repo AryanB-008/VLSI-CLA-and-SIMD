@@ -1,0 +1,44 @@
+* NGSPICE file created from CARRY_STAGE_6T.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt CARRY_STAGE_6T G P Cin Cout_B VDD VSS
+M1000 Cout_B P a_10_65# VDD pfet w=0.72u l=0.18u
++  ad=0.4536p pd=2.7u as=0.7776p ps=5.04u
+M1001 a_19_11# P VSS Gnd nfet w=0.54u l=0.18u
++  ad=0.3402p pd=2.34u as=0.5346p ps=4.14u
+M1002 VSS G Cout_B Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0.3402p ps=2.34u
+M1003 a_10_65# Cin Cout_B VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 Cout_B Cin a_19_11# Gnd nfet w=0.54u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 a_10_65# G VDD VDD pfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0.3888p ps=2.52u
+C0 VDD a_10_65# 0.30fF
+C1 VDD G 0.09fF
+C2 G VSS 0.02fF
+C3 Cin a_10_65# 0.15fF
+C4 P Cout_B 0.10fF
+C5 Cin G 0.21fF
+C6 VDD P 0.09fF
+C7 P VSS 0.02fF
+C8 Cin P 0.24fF
+C9 VDD Cout_B 0.11fF
+C10 Cout_B VSS 0.11fF
+C11 Cin Cout_B 0.04fF
+C12 VDD Cin 0.09fF
+C13 Cin VSS 0.02fF
+C14 P a_10_65# 0.16fF
+C15 G P 0.28fF
+C16 Cout_B a_10_65# 0.49fF
+C17 G Cout_B 0.26fF
+C18 a_10_65# Gnd 0.29fF
+C19 VSS Gnd 0.24fF
+C20 Cout_B Gnd 0.45fF
+C21 Cin Gnd 0.39fF
+C22 P Gnd 0.39fF
+C23 G Gnd 0.51fF
+C24 VDD Gnd 1.60fF
+.ends
+

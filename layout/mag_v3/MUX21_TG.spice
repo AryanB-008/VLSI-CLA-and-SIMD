@@ -1,0 +1,41 @@
+* NGSPICE file created from MUX21_TG.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt MUX21_TG D0 D1 S S_B Y VDD VSS
+M1000 Y S D0 VDD pfet w=0.54u l=0.18u
++  ad=0.3402p pd=2.34u as=0.2916p ps=2.16u
+M1001 Y S_B D0 Gnd nfet w=0.54u l=0.18u
++  ad=0.3402p pd=2.34u as=0.2916p ps=2.16u
+M1002 D1 S_B Y VDD pfet w=0.54u l=0.18u
++  ad=0.243p pd=1.98u as=0p ps=0u
+M1003 D1 S Y Gnd nfet w=0.54u l=0.18u
++  ad=0.243p pd=1.98u as=0p ps=0u
+C0 VDD S 0.10fF
+C1 VSS Y 0.05fF
+C2 VSS S_B 0.02fF
+C3 VSS D0 0.05fF
+C4 Y S_B 0.21fF
+C5 Y D0 0.47fF
+C6 VSS D1 0.05fF
+C7 D0 S_B 0.00fF
+C8 Y D1 0.45fF
+C9 D1 S_B 0.31fF
+C10 VDD Y 0.12fF
+C11 VSS S 0.02fF
+C12 Y S 0.10fF
+C13 VDD S_B 0.10fF
+C14 VDD D0 0.13fF
+C15 S_B S 0.53fF
+C16 D0 S 0.23fF
+C17 VDD D1 0.13fF
+C18 D1 S 0.11fF
+C19 VSS Gnd 0.25fF
+C20 D1 Gnd 0.64fF
+C21 Y Gnd 0.48fF
+C22 D0 Gnd 0.51fF
+C23 S_B Gnd 0.46fF
+C24 S Gnd 0.52fF
+C25 VDD Gnd 1.91fF
+.ends
+

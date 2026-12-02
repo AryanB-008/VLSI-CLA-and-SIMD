@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 620" width="1020" height="620">
+  <defs>
+    <style>
+      text { font-family: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 10px; font-weight: 500; fill: #475569; }
+      .rail-label { font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+      .gate-label { font-size: 10px; font-weight: 700; fill: #dc2626; }
+      .net-label { font-size: 9px; font-weight: 600; fill: #0f172a; }
+      .port-label { font-size: 9.5px; font-weight: 700; fill: #7e22ce; }
+      .stage-label { font-size: 9px; font-weight: 700; }
+      .legend-text { font-size: 9px; font-weight: 500; fill: #334155; }
+      .desc-text { font-size: 9px; font-weight: 500; fill: #64748b; }
+      .block-title { font-size: 10.5px; font-weight: 700; fill: #1e3a8a; }
+      .halo { paint-order: stroke fill; stroke: #ffffff; stroke-width: 3.5px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1020" height="620" fill="#ffffff" />
+
+  
+  <text x="510.0" y="22" text-anchor="middle" class="title">SUM_BLOCK (4-Bit Sum Generation Macro)</text>
+  <text x="510.0" y="38" text-anchor="middle" class="sub">4-Bit Sum Generation Unit | Mixed XOR, Inverter &amp; TG-Mux Topologies | All L=0.18u</text>
+  <text x="510.0" y="52" text-anchor="middle" class="sub">Cells: XS0(XOR2_OPT), XS1(XOR2_FROM_CB), XINV_P2 + XINV_S2 (INV) + XMUX_S2 (TG Mux), XMUX_C3(TG Mux), XS3(XOR2_OPT)</text>
+
+  
+  <rect x="25" y="74" width="865" height="7" fill="#2563eb" rx="1.5" />
+  <text x="457" y="69" text-anchor="middle" class="rail-label">VDD (Row Metal 1 Power Rail)</text>
+
+  
+  <rect x="25" y="81" width="865" height="135" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2" stroke-dasharray="4,3" opacity="0.45" rx="3" />
+  <rect x="835" y="88" width="50" height="16" fill="#fef08a" rx="3" opacity="0.8" />
+  <text x="860" y="100" text-anchor="middle" class="net-label" fill="#854d0e">n-well</text>
+
+  
+  <rect x="40" y="88" width="135" height="18" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8" rx="3" />
+  <text x="107" y="101" text-anchor="middle" class="block-title">XS0 (XOR2_OPT: S0)</text>
+
+  <rect x="195" y="88" width="150" height="18" fill="#f0fdf4" stroke="#86efac" stroke-width="0.8" rx="3" />
+  <text x="270" y="101" text-anchor="middle" class="block-title">XS1 (XOR_CB: S1)</text>
+
+  <rect x="355" y="88" width="160" height="18" fill="#fefce8" stroke="#fde047" stroke-width="0.8" rx="3" />
+  <text x="435" y="101" text-anchor="middle" class="block-title">XINV_P2, XINV_S2, XMUX_S2</text>
+
+  <rect x="525" y="88" width="130" height="18" fill="#faf5ff" stroke="#d8b4fe" stroke-width="0.8" rx="3" />
+  <text x="590" y="101" text-anchor="middle" class="block-title">XMUX_C3 (Mux)</text>
+
+  <rect x="675" y="88" width="135" height="18" fill="#fff1f2" stroke="#fecdd3" stroke-width="0.8" rx="3" />
+  <text x="742" y="101" text-anchor="middle" class="block-title">XS3 (XOR2_OPT: S3)</text>
+
+  
+  <rect x="40" y="148" width="775" height="9" fill="#16a34a" rx="2.5" />
+  <text x="25" y="154" text-anchor="middle" class="net-label halo" fill="#15803d">p-diff</text>
+
+  
+  
+  <rect x="75" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="115" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="65" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="77" y="124" text-anchor="middle" class="gate-label">P0</text>
+  <rect x="105" y="112" width="26" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="118" y="124" text-anchor="middle" class="gate-label">Cin</text>
+
+  
+  <rect x="235" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="285" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="225" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="237" y="124" text-anchor="middle" class="gate-label">P1</text>
+  <rect x="270" y="112" width="34" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="287" y="124" text-anchor="middle" class="gate-label">C1_B</text>
+
+  
+  
+  <rect x="385" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="423" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="463" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="375" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="387" y="124" text-anchor="middle" class="gate-label">P2</text>
+  <rect x="408" y="112" width="34" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="425" y="124" text-anchor="middle" class="gate-label halo">S2_1</text>
+  <rect x="446" y="112" width="40" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="466" y="124" text-anchor="middle" class="gate-label">C2/C2_B</text>
+  
+  <line x1="405" y1="158" x2="405" y2="322" stroke="#2563eb" stroke-width="1.8" />
+  <line x1="444" y1="158" x2="444" y2="322" stroke="#2563eb" stroke-width="1.8" />
+  <text x="405" y="300" text-anchor="middle" class="net-label halo">S2_1</text>
+  <text x="444" y="300" text-anchor="middle" class="net-label halo">S2_0</text>
+
+  
+  <rect x="560" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="605" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="715" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="755" y="128" width="4" height="235" fill="#dc2626" rx="1" />
+  <rect x="550" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="562" y="124" text-anchor="middle" class="gate-label">G2</text>
+  <rect x="705" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="717" y="124" text-anchor="middle" class="gate-label">P3</text>
+  <rect x="745" y="112" width="24" height="16" fill="#ffffff" stroke="#ef4444" stroke-width="1" rx="2" />
+  <text x="757" y="124" text-anchor="middle" class="gate-label">C3</text>
+
+  
+  <rect x="40" y="325" width="775" height="9" fill="#16a34a" rx="2.5" />
+  <text x="25" y="331" text-anchor="middle" class="net-label halo" fill="#15803d">n-diff</text>
+
+  
+  
+  <line x1="145" y1="158" x2="145" y2="322" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="135" y="235" width="22" height="16" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="146" y="247" text-anchor="middle" class="net-label" fill="#1d4ed8">S0</text>
+
+  
+  <line x1="315" y1="158" x2="315" y2="322" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="305" y="235" width="22" height="16" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="316" y="247" text-anchor="middle" class="net-label" fill="#1d4ed8">S1</text>
+
+  
+  <line x1="490" y1="158" x2="490" y2="322" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="479" y="235" width="22" height="16" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="490" y="247" text-anchor="middle" class="net-label" fill="#1d4ed8">S2</text>
+
+  
+  <line x1="785" y1="158" x2="785" y2="322" stroke="#2563eb" stroke-width="2.5" />
+  <rect x="775" y="235" width="22" height="16" fill="#ffffff" stroke="#93c5fd" stroke-width="0.8" rx="2" />
+  <text x="786" y="247" text-anchor="middle" class="net-label" fill="#1d4ed8">S3</text>
+
+  
+  <rect x="25" y="418" width="865" height="7" fill="#2563eb" rx="1.5" />
+  <text x="457" y="438" text-anchor="middle" class="rail-label">VSS (Continuous Metal 1 Bottom Rail)</text>
+
+  
+  <rect x="910" y="110" width="85" height="22" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4" />
+  <text x="952" y="125" text-anchor="middle" class="port-label">S0 (M3)</text>
+  <rect x="910" y="140" width="85" height="22" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4" />
+  <text x="952" y="155" text-anchor="middle" class="port-label">S1 (M3)</text>
+  <rect x="910" y="170" width="85" height="22" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4" />
+  <text x="952" y="185" text-anchor="middle" class="port-label">S2 (M3)</text>
+  <rect x="910" y="200" width="85" height="22" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="4" />
+  <text x="952" y="215" text-anchor="middle" class="port-label">S3 (M3)</text>
+
+  
+  <rect x="25" y="480" width="970" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" rx="4" />
+  <rect x="35" y="493" width="16" height="4" fill="#dc2626" rx="1" />
+  <text x="56" y="498" class="legend-text">Poly</text>
+  <rect x="100" y="493" width="16" height="4" fill="#16a34a" rx="1" />
+  <text x="121" y="498" class="legend-text">Diff</text>
+  <rect x="165" y="493" width="16" height="4" fill="#2563eb" rx="1" />
+  <text x="186" y="498" class="legend-text">M1</text>
+  <line x1="225" y1="495" x2="243" y2="495" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="4,2" />
+  <text x="248" y="498" class="legend-text">M2</text>
+  <rect x="290" y="489" width="12" height="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.2" rx="2" />
+  <text x="307" y="498" class="legend-text">M3 (Port)</text>
+  <rect x="390" y="490" width="10" height="10" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" />
+  <text x="406" y="498" class="legend-text">Contact / Via</text>
+
+  
+  <text x="510.0" y="526" text-anchor="middle" class="desc-text">SUM_BLOCK: 4-Bit Sum Generation Macro producing S[3:0] from P[3:0] and Carry signals</text>
+  <text x="510.0" y="542" text-anchor="middle" class="desc-text">Sum cells: XS0(XOR2_OPT), XS1(XOR2_FROM_CB), S2 = C2 ? S2_1 : S2_0 with S2_1 = NOT P2, S2_0 = NOT S2_1 (2x INV + MUX21_TG), XS3(XOR2_OPT)</text>
+  <text x="510.0" y="558" text-anchor="middle" class="desc-text">Accepts C1_B directly; C2/C2_B drive only MOSFET gates (S2 mux, C3 mux), and the S2 mux inputs are restored inverter outputs</text>
+</svg>

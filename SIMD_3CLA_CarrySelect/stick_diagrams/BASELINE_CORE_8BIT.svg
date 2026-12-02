@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1259 521" width="1259" height="521">
+  <defs><style>
+    text { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 10px; font-weight: 500; fill: #475569; }
+    .rail { font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+    .gate { font-size: 10px; font-weight: 700; fill: #dc2626; }
+    .net { font-size: 9px; font-weight: 600; fill: #0f172a; }
+    .port { font-size: 9.5px; font-weight: 700; fill: #7e22ce; }
+    .small { font-size: 8.5px; font-weight: 500; fill: #334155; }
+    .desc { font-size: 9px; font-weight: 500; fill: #64748b; }
+    .blk { font-size: 11px; font-weight: 700; fill: #ffffff; }
+    .blks { font-size: 8.5px; font-weight: 600; fill: #e2e8f0; }
+    .halo { paint-order: stroke fill; stroke: #ffffff; stroke-width: 3px; stroke-linejoin: round; }
+  </style></defs>
+<rect x="0" y="0" width="1259" height="521" fill="#ffffff"/>
+<text x="629.5" y="22.0" text-anchor="middle" class="title" >BASELINE_CORE_8BIT (direct 8-bit CLA, reference)</text>
+<text x="629.5" y="38.0" text-anchor="middle" class="sub" >248T = 2 x CLA_4BIT; CLA0 Cout wired straight into CLA1 Cin (no gating cell)</text>
+<text x="629.5" y="52.0" text-anchor="middle" class="sub" >Part-II item 4 reference for the delay / power penalty of the SIMD reconfigurability</text>
+<rect x="30.0" y="413.5" width="1000.0" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="67.0" width="1000.0" height="6" fill="#2563eb" opacity="0.85"/>
+<rect x="30.0" y="70.0" width="493.0" height="346.5" fill="#0f172a" rx="3"/>
+<text x="276.5" y="239.2" text-anchor="middle" class="blk" >CLA0</text>
+<text x="276.5" y="255.2" text-anchor="middle" class="blks" style="font-size:7.5px">CLA_4BIT (Part-I 4-Bit CLA, 124T)</text>
+<rect x="537.0" y="70.0" width="493.0" height="346.5" fill="#0f172a" rx="3"/>
+<text x="783.5" y="239.2" text-anchor="middle" class="blk" >CLA1</text>
+<text x="783.5" y="255.2" text-anchor="middle" class="blks" style="font-size:7.5px">CLA_4BIT (Part-I 4-Bit CLA, 124T)</text>
+<rect x="30.0" y="70.0" width="7.0" height="346.5" fill="#9333ea" opacity="0.6"/>
+<rect x="42.7" y="70.0" width="7.0" height="346.5" fill="#9333ea" opacity="0.6"/>
+<rect x="1059" y="70" width="175" height="21" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.3" rx="4"/>
+<text x="1147.0" y="84.0" text-anchor="middle" class="port" >a[7:0], b[7:0], Cin</text>
+<rect x="1059" y="97" width="175" height="21" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.3" rx="4"/>
+<text x="1147.0" y="111.0" text-anchor="middle" class="port" >S[7:0], Cout</text>
+<rect x="25" y="429" width="1209" height="26" fill="#f8fafc" stroke="#cbd5e1" rx="4"/>
+<line x1="45" y1="442" x2="67" y2="442" stroke="#dc2626" stroke-width="4"/>
+<text x="73.0" y="445.0" text-anchor="start" class="small" >Poly</text>
+<line x1="165" y1="442" x2="187" y2="442" stroke="#16a34a" stroke-width="4"/>
+<text x="193.0" y="445.0" text-anchor="start" class="small" >Diff</text>
+<line x1="285" y1="442" x2="307" y2="442" stroke="#2563eb" stroke-width="4"/>
+<text x="313.0" y="445.0" text-anchor="start" class="small" >M1</text>
+<line x1="405" y1="442" x2="427" y2="442" stroke="#0284c7" stroke-width="4" stroke-dasharray="5,3"/>
+<text x="433.0" y="445.0" text-anchor="start" class="small" >M2 / M4-M5 route</text>
+<rect x="525" y="436" width="12" height="12" fill="none" stroke="#7e22ce" stroke-width="1.4" rx="2"/>
+<text x="543.0" y="445.0" text-anchor="start" class="small" >Port (metal4 pin)</text>
+<text x="629.5" y="471.0" text-anchor="middle" class="desc" >Shared Part-I CLA_4BIT macro, routing grid, and power scheme with the SIMD core.</text>
+</svg>
