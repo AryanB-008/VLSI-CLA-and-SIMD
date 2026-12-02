@@ -1,0 +1,1 @@
+The brief explanation for the architectures has been provided in the layout and the design summary docs, the files for simd are in a separate folder appropriately labelled, the verilog files are together for both in the verilog folder
